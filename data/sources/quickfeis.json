@@ -1,30 +1,5 @@
 [
  {
-  "address": "400 W Wisconsin Ave",
-  "city": "Milwaukee",
-  "country": "US",
-  "end_date": "2026-11-29",
-  "extra": {
-   "registration_closes": "2026-10-01",
-   "registration_opens": "2026-09-01"
-  },
-  "host": null,
-  "name": "2026 Mid-America Oireachtas",
-  "platform_ids": {},
-  "region": "Mid America",
-  "registration_links": {
-   "quickfeis": "https://www.quickfeis.com/"
-  },
-  "source": "quickfeis",
-  "source_id": "2026-mid-america-oireachtas-2026-11-27",
-  "source_url": "https://www.quickfeis.com/",
-  "sources": [],
-  "start_date": "2026-11-27",
-  "state": "WI",
-  "venue": "The Baird Center",
-  "website": null
- },
- {
   "address": "2201 N Stemmons Freeway",
   "city": "Dallas",
   "country": "US",

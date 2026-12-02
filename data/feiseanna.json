@@ -37,7 +37,7 @@
    "country": "US",
    "end_date": "2026-12-05",
    "extra": {
-    "registration_status": "Registration is Open"
+    "registration_status": "Registration is CLOSED"
    },
    "host": "Claddagh School of Irish Dancing",
    "name": "Feile na Nollaig 2026",
@@ -131,7 +131,7 @@
    "country": "US",
    "end_date": "2026-12-06",
    "extra": {
-    "registration_status": "Registration is Open"
+    "registration_status": "Registration is CLOSED"
    },
    "host": "Claddagh School of Irish Dancing",
    "name": "The Christmas Feis 2026",
