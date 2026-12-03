@@ -1,5 +1,5 @@
 {
- "count": 63,
+ "count": 65,
  "feiseanna": [
   {
    "address": "2201 N Stemmons Freeway",
@@ -40,11 +40,11 @@
     "registration_status": "Registration is CLOSED"
    },
    "host": "Claddagh School of Irish Dancing",
-   "name": "Feile na Nollaig 2026",
+   "name": "Feile na Nollaig",
    "platform_ids": {
     "feisworx": "2425"
    },
-   "region": "Eastern Canada",
+   "region": null,
    "registration_links": {
     "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
@@ -55,14 +55,35 @@
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
-    },
+    }
+   ],
+   "start_date": "2026-12-05",
+   "state": "CA",
+   "venue": null,
+   "website": null
+  },
+  {
+   "address": null,
+   "city": null,
+   "country": "CA",
+   "end_date": "2026-12-05",
+   "extra": {},
+   "host": null,
+   "name": "Feile Nollaig",
+   "platform_ids": {},
+   "region": "Eastern Canada",
+   "registration_links": {},
+   "source": "eastern_canada",
+   "source_id": "feile-nollaig-2026-12-05",
+   "source_url": null,
+   "sources": [
     {
      "source": "eastern_canada",
      "url": null
     }
    ],
    "start_date": "2026-12-05",
-   "state": "CA",
+   "state": null,
    "venue": null,
    "website": null
   },
@@ -134,7 +155,7 @@
     "registration_status": "Registration is CLOSED"
    },
    "host": "Claddagh School of Irish Dancing",
-   "name": "The Christmas Feis 2026",
+   "name": "The Christmas Feis",
    "platform_ids": {
     "feisworx": "2426"
    },
@@ -157,7 +178,7 @@
    "website": null
   },
   {
-   "address": null,
+   "address": "1250 W Wisconsin Ave",
    "city": "Milwaukee",
    "country": "US",
    "end_date": "2026-12-12",
@@ -165,11 +186,11 @@
     "registration_status": "Registration is Open"
    },
    "host": "American Company of Irish Dance / Marquette",
-   "name": "AMCO Marquette Grade Exams 2026",
+   "name": "AMCO Marquette Grade Exams",
    "platform_ids": {
     "feisworx": "2430"
    },
-   "region": null,
+   "region": "Mid America",
    "registration_links": {
     "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
@@ -180,12 +201,16 @@
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/marquette-university-grade-exams/"
     }
    ],
    "start_date": "2026-12-12",
    "state": "WI",
-   "venue": null,
-   "website": null
+   "venue": "Marquette University",
+   "website": "https://sites.google.com/view/marquette-clrgexams"
   },
   {
    "address": "1111 Airport Boulevard",
@@ -255,26 +280,26 @@
    "extra": {
     "registration_status": "Registration is Open"
    },
-   "host": "An Daire Academy of Irish Dance & Pacific Celtic Foundation",
-   "name": "Portland New Year\u2019s Feis",
+   "host": "An Daire",
+   "name": "Portland New Year Feis",
    "platform_ids": {
     "feisworx": "2431"
    },
    "region": "Western US",
    "registration_links": {
-    "feisworx": "https://www.feisworx.com/"
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
-   "source": "idtana",
-   "source_id": "portland-new-years-feis-3",
-   "source_url": "https://idtana.org/events/portland-new-years-feis-3/",
+   "source": "feisworx",
+   "source_id": "2431",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
    "sources": [
-    {
-     "source": "idtana",
-     "url": "https://idtana.org/events/portland-new-years-feis-3/"
-    },
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/portland-new-years-feis-3/"
     }
    ],
    "start_date": "2027-01-16",
@@ -320,26 +345,26 @@
    "extra": {
     "registration_status": "Registration is Open"
    },
-   "host": "An Daire Academy of Irish Dance & Pacific Celtic Foundation",
+   "host": "An Daire",
    "name": "Northwest Winterfeis",
    "platform_ids": {
     "feisworx": "2432"
    },
    "region": "Western US",
    "registration_links": {
-    "feisworx": "https://www.feisworx.com/"
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
-   "source": "idtana",
-   "source_id": "northwest-winterfeis-3",
-   "source_url": "https://idtana.org/events/northwest-winterfeis-3/",
+   "source": "feisworx",
+   "source_id": "2432",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
    "sources": [
-    {
-     "source": "idtana",
-     "url": "https://idtana.org/events/northwest-winterfeis-3/"
-    },
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/northwest-winterfeis-3/"
     }
    ],
    "start_date": "2027-01-17",
@@ -385,32 +410,32 @@
    "extra": {
     "registration_status": "Registration is Open"
    },
-   "host": "McTeggart",
+   "host": "McTeggart, CO",
    "name": "Avalon Winterfeis",
    "platform_ids": {
     "feisworx": "2437"
    },
    "region": "Western US",
    "registration_links": {
-    "feisworx": "https://feisworx.com/"
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
-   "source": "idtana",
-   "source_id": "avalon-winterfeis",
-   "source_url": "https://idtana.org/events/avalon-winterfeis/",
+   "source": "feisworx",
+   "source_id": "2437",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
    "sources": [
-    {
-     "source": "idtana",
-     "url": "https://idtana.org/events/avalon-winterfeis/"
-    },
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/avalon-winterfeis/"
     }
    ],
    "start_date": "2027-01-18",
    "state": "CO",
    "venue": "The Avalon Ballroom",
-   "website": "https://sites.google.com/view/winterfeis26?usp=sharing"
+   "website": "http://cofeis.org"
   },
   {
    "address": null,
@@ -421,7 +446,7 @@
     "registration_status": "Registration is Open"
    },
    "host": "Scariff Locklier Leonelli School of Irish Dancing",
-   "name": "Feis On The Gulf 2027",
+   "name": "Feis On The Gulf",
    "platform_ids": {
     "feisworx": "2428"
    },
@@ -452,7 +477,7 @@
     "registration_status": "Registration is Open"
    },
    "host": "Scariff School of Irish Dance",
-   "name": "Florida State Championships 2027",
+   "name": "Florida State Championships",
    "platform_ids": {
     "feisworx": "2429"
    },
@@ -532,43 +557,8 @@
    "website": "https://www.westerncanadianopen.com"
   },
   {
-   "address": "24 Public Square",
-   "city": "Cleveland",
-   "country": "US",
-   "end_date": "2027-02-06",
-   "extra": {
-    "registration_status": "Registration is Open"
-   },
-   "host": "North Coast Feis",
-   "name": "North Coast Feis",
-   "platform_ids": {
-    "feisworx": "2427"
-   },
-   "region": "Mid America",
-   "registration_links": {
-    "feisworx": "http://www.feisworx.com"
-   },
-   "source": "idtana",
-   "source_id": "north-coast-feis-3",
-   "source_url": "https://idtana.org/events/north-coast-feis-3/",
-   "sources": [
-    {
-     "source": "idtana",
-     "url": "https://idtana.org/events/north-coast-feis-3/"
-    },
-    {
-     "source": "feisworx",
-     "url": "https://www.feisworx.com/feisinfo.php"
-    }
-   ],
-   "start_date": "2027-02-06",
-   "state": "OH",
-   "venue": "Hotel Cleveland",
-   "website": "http://www.leneghanacademy.com"
-  },
-  {
    "address": "4700 Emperor Blvd",
-   "city": "Durham,",
+   "city": "Durham",
    "country": "US",
    "end_date": "2027-02-06",
    "extra": {
@@ -632,7 +622,7 @@
     "registration_status": "Registration is Open"
    },
    "host": "The Shelley School of Irish Dance",
-   "name": "Shelley Wasatch Winter Feis 2027",
+   "name": "Shelley Wasatch Winter Feis",
    "platform_ids": {
     "feisworx": "2436"
    },
@@ -653,6 +643,41 @@
    "state": "UT",
    "venue": null,
    "website": "http://www.shelleyirishdance.com"
+  },
+  {
+   "address": "24 Public Square",
+   "city": "Cleveland",
+   "country": "US",
+   "end_date": "2027-02-06",
+   "extra": {
+    "registration_status": "Registration is Open"
+   },
+   "host": "North Coast Feis Committee",
+   "name": "The North Coast Feis",
+   "platform_ids": {
+    "feisworx": "2427"
+   },
+   "region": "Mid America",
+   "registration_links": {
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
+   },
+   "source": "feisworx",
+   "source_id": "2427",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
+   "sources": [
+    {
+     "source": "feisworx",
+     "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/north-coast-feis-3/"
+    }
+   ],
+   "start_date": "2027-02-06",
+   "state": "OH",
+   "venue": "Hotel Cleveland",
+   "website": "https://www.leneghanacademy.com/ncfgrade-exams.html"
   },
   {
    "address": "24 Public Square",
@@ -683,7 +708,7 @@
   },
   {
    "address": "4700 Emperor Blvd",
-   "city": "Durham,",
+   "city": "Durham",
    "country": "US",
    "end_date": "2027-02-07",
    "extra": {
@@ -720,7 +745,7 @@
     "registration_status": "Registration is Open"
    },
    "host": "St. Louis Irish Arts",
-   "name": "St Louis Irish Arts Feis 2027",
+   "name": "St Louis Irish Arts Feis",
    "platform_ids": {
     "feisworx": "2438"
    },
@@ -744,7 +769,7 @@
   },
   {
    "address": "215 E Division Rd",
-   "city": "Valparaiso,",
+   "city": "Valparaiso",
    "country": "US",
    "end_date": "2027-02-13",
    "extra": {
@@ -800,7 +825,7 @@
    "website": "https://irishdancenewmexico.com/"
   },
   {
-   "address": null,
+   "address": "7450 Hazard Center Drive",
    "city": "San Diego",
    "country": "US",
    "end_date": "2027-02-13",
@@ -808,11 +833,11 @@
     "registration_status": "Registration is Open"
    },
    "host": "Clan Rince School of Irish Dance",
-   "name": "San Diego Winter Feis 2027",
+   "name": "San Diego Winter Feis",
    "platform_ids": {
     "feisworx": "2434"
    },
-   "region": null,
+   "region": "Western US",
    "registration_links": {
     "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
@@ -823,11 +848,15 @@
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/san-diego-winter-feis-2/"
     }
    ],
    "start_date": "2027-02-13",
    "state": "CA",
-   "venue": null,
+   "venue": "DoubleTree by Hilton San Diego, CA",
    "website": null
   },
   {
@@ -859,7 +888,7 @@
   },
   {
    "address": "215 E Division Rd",
-   "city": "Valparaiso,",
+   "city": "Valparaiso",
    "country": "US",
    "end_date": "2027-02-14",
    "extra": {
@@ -888,7 +917,7 @@
    "website": null
   },
   {
-   "address": null,
+   "address": "7450 Hazard Center Drive",
    "city": "San Diego",
    "country": "US",
    "end_date": "2027-02-14",
@@ -896,11 +925,11 @@
     "registration_status": "Registration is Open"
    },
    "host": "Clan Rince School of Irish Dance",
-   "name": "Clan Rince Feis 2027",
+   "name": "Clan Rince Feis",
    "platform_ids": {
     "feisworx": "2435"
    },
-   "region": null,
+   "region": "Western US",
    "registration_links": {
     "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
@@ -911,11 +940,15 @@
     {
      "source": "feisworx",
      "url": "https://www.feisworx.com/feisinfo.php"
+    },
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/clan-rince-feis-2/"
     }
    ],
    "start_date": "2027-02-14",
    "state": "CA",
-   "venue": null,
+   "venue": "DoubleTree by Hilton San Diego",
    "website": null
   },
   {
@@ -927,7 +960,7 @@
     "registration_status": "Registration is Open"
    },
    "host": "St. Louis Feis",
-   "name": "St Louis Winter Feis 2027",
+   "name": "St Louis Winter Feis",
    "platform_ids": {
     "feisworx": "2439"
    },
@@ -1217,6 +1250,33 @@
     }
    ],
    "start_date": "2027-04-23",
+   "state": "NS",
+   "venue": "Halifax",
+   "website": "https://risingtideacademy.ca/acidc/"
+  },
+  {
+   "address": "1181 Hollis St",
+   "city": "Halifax",
+   "country": "CA",
+   "end_date": "2027-04-25",
+   "extra": {},
+   "host": "Rising Tide Irish Dance Academy",
+   "name": "Atlantic Canadian Irish Dance Championships",
+   "platform_ids": {},
+   "region": "Eastern Canada",
+   "registration_links": {
+    "ifeis": "https://www.ifeis.net/feiseanna"
+   },
+   "source": "idtana",
+   "source_id": "atlantic-canadian-irish-dance-championships-2",
+   "source_url": "https://idtana.org/events/atlantic-canadian-irish-dance-championships-2/",
+   "sources": [
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/atlantic-canadian-irish-dance-championships-2/"
+    }
+   ],
+   "start_date": "2027-04-24",
    "state": "NS",
    "venue": "Halifax",
    "website": "https://risingtideacademy.ca/acidc/"

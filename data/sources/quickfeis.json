@@ -440,7 +440,7 @@
  },
  {
   "address": "4700 Emperor Blvd",
-  "city": "Durham,",
+  "city": "Durham",
   "country": "US",
   "end_date": "2027-02-06",
   "extra": {
@@ -465,7 +465,7 @@
  },
  {
   "address": "4700 Emperor Blvd",
-  "city": "Durham,",
+  "city": "Durham",
   "country": "US",
   "end_date": "2027-02-07",
   "extra": {
@@ -490,7 +490,7 @@
  },
  {
   "address": "215 E Division Rd",
-  "city": "Valparaiso,",
+  "city": "Valparaiso",
   "country": "US",
   "end_date": "2027-02-13",
   "extra": {
@@ -515,7 +515,7 @@
  },
  {
   "address": "215 E Division Rd",
-  "city": "Valparaiso,",
+  "city": "Valparaiso",
   "country": "US",
   "end_date": "2027-02-14",
   "extra": {
