@@ -34,7 +34,20 @@ def _same(a: Feis, b: Feis) -> bool:
         return False
     if ta == tb or set(ta) <= set(tb) or set(tb) <= set(ta):
         return True
-    return SequenceMatcher(None, " ".join(ta), " ".join(tb)).ratio() >= 0.85
+    if SequenceMatcher(None, " ".join(ta), " ".join(tb)).ratio() >= 0.85:
+        return True
+    # Same city and exactly the same days, named differently by two lists ("Marquette University Grade Exams"
+    # on IDTANA is "AMCO Marquette Grade Exams" on FeisWorx): one shared word is enough, unless one is grade
+    # exams and the other a feis (a host often runs both). Overlapping days are not enough: a mini feis on
+    # the last day of an Oireachtas in the same hall is its own event.
+    if (a.city and b.city and a.city.strip().lower() == b.city.strip().lower()
+            and (a.start_date, a_end) == (b.start_date, b_end) and set(ta) & set(tb)):
+        return _exams(ta) == _exams(tb)
+    return False
+
+
+def _exams(tokens: list[str]) -> bool:
+    return bool({"exam", "exams", "grade", "grades"} & set(tokens))
 
 
 def _absorb(base: Feis, other: Feis) -> None:
@@ -70,5 +83,7 @@ def merge(records: list[tuple[int, Feis]]) -> list[Feis]:
             _absorb(hit, rec)
         else:
             out.append(rec)
+    for f in out:
+        f.extra.pop("page_modified", None)                   # bookkeeping of the IDTANA adapter, not feed data
     out.sort(key=lambda f: (f.start_date or "", f.name.lower()))
     return out
