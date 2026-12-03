@@ -218,3 +218,14 @@ def test_registration_button_sets_status():
     # An app that reads "closed" before "open" shows the opening-soon feis as closed, not open.
     soon = by["Wisconsin Winter Feis"].lower()
     assert "closed" in soon and "soon" in soon
+
+
+def test_upcoming_feis_heading_since_redesign():
+    # QuickFeis's Nov 2026 redesign renamed "FUTURE FEISES" to "UPCOMING FEIS".
+    lines = ["UPCOMING FEIS", "West Virginia Feis", "Mar 20", "Saturday", "Open Date:", "TBD",
+             "Chicago Feis", "May 29-30", "Sat & Sun", "Open Date:", "TBD", "Welcome to QuickFeis!"]
+    page = "".join(f"<div>{html.escape(ln)}</div>" for ln in lines)
+    recs, warns = parse_home(page, dt.date(2026, 12, 2))
+    got = sorted((f.name, f.start_date, f.end_date) for f in recs)
+    assert got == [("Chicago Feis", "2027-05-29", "2027-05-30"), ("West Virginia Feis", "2027-03-20", "2027-03-20")], got
+    assert not warns

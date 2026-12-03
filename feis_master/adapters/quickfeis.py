@@ -1,7 +1,7 @@
 """QuickFeis home page (https://www.quickfeis.com/).
 
 Server-rendered ASP.NET page. Two kinds of content are read from its text:
-  * "FUTURE FEISES": name / "Jan 16" / weekday / "Open Date:". No year and no venue, so the
+  * "UPCOMING FEIS" (was "FUTURE FEISES"): name / "Jan 16" / weekday / "Open Date:". No year and no venue, so the
     year is inferred from the weekday (Jan 16 + Saturday -> 2027).
   * Detail panels for feiseanna open for registration: title, "<Region> - <Country>",
     weekday + dd-Mon-yyyy lines, and a FEIS/OIREACHTAS VENUE block (name, street, city,
@@ -105,6 +105,7 @@ def _venue(block: list[str]) -> dict:
     return out
 
 
+FUTURE_HEADINGS = {"UPCOMING FEIS", "UPCOMING FEISES", "FUTURE FEISES", "FUTURE FEIS"}
 BUTTON_ID = re.compile(r"ListViewActive(Feis|Oireachtas)_ButtonRegistration_(\d+)$")
 # The button text, as the status sentence the feed carries. Apps read "closed" before "open", so the
 # opening-soon one reads as closed (no entries taken yet) to an app that knows nothing more.
@@ -160,10 +161,8 @@ def parse_home(html: str, today: dt.date | None = None) -> tuple[list[Feis], lis
             cur.extra.setdefault(k, v)
 
     # ---- FUTURE FEISES list
-    try:
-        start = lines.index("FUTURE FEISES") + 1
-    except ValueError:
-        start = None
+    # The heading was "FUTURE FEISES" until QuickFeis's Nov 2026 redesign, "UPCOMING FEIS" since.
+    start = next((i + 1 for i, ln in enumerate(lines) if ln.upper() in FUTURE_HEADINGS), None)
     if start is not None:
         end = next((i for i in range(start, len(lines)) if lines[i].startswith("Welcome to QuickFeis")), len(lines))
         for i in range(start + 3, end):
