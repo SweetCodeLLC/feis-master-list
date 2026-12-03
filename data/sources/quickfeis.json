@@ -1,5 +1,270 @@
 [
  {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-03-20",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "West Virginia Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "west-virginia-feis-2027-03-20",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-03-20",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-03-21",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Bell Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "bell-feis-2027-03-21",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-03-21",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-04-03",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Richens Timm SATURDAY Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "richens-timm-saturday-feis-2027-04-03",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-04-03",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-04-04",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Richens Timm SUNDAY Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "richens-timm-sunday-feis-2027-04-04",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-04-04",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-05-30",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Chicago Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "chicago-feis-2027-05-29",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-05-29",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-06-05",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Kinsella Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "kinsella-feis-2027-06-05",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-06-05",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-06-06",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Cream City Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "cream-city-feis-2027-06-06",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-06-06",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-06-05",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Buffalo Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "buffalo-feis-2027-06-05",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-06-05",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-07-25",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Tessie Burke Jig Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "tessie-burke-jig-feis-2027-07-25",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-07-25",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-07-25",
+  "extra": {
+   "date_inferred_from_weekday": true,
+   "date_uncertain": "'Jul 25' on 'Saturday' matches no upcoming year"
+  },
+  "host": null,
+  "name": "Tessie Burke Reel Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "tessie-burke-reel-feis-2027-07-25",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-07-25",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-11-06",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Michael Berry Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "michael-berry-feis-2027-11-06",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-11-06",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
   "address": "2201 N Stemmons Freeway",
   "city": "Dallas",
   "country": "US",
@@ -54,7 +319,8 @@
   "country": "US",
   "end_date": "2026-12-26",
   "extra": {
-   "registration_closes": "2026-12-14"
+   "registration_closes": "2026-12-14",
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "Pittsburgh Winter Feis",
@@ -78,7 +344,8 @@
   "country": "US",
   "end_date": "2026-12-27",
   "extra": {
-   "registration_closes": "2026-12-14"
+   "registration_closes": "2026-12-14",
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "Pittsburgh Snow Feis",
@@ -102,7 +369,8 @@
   "country": "US",
   "end_date": "2027-01-16",
   "extra": {
-   "registration_closes": "2027-01-04"
+   "registration_closes": "2027-01-04",
+   "registration_status": "Registration opening soon (closed for now)"
   },
   "host": null,
   "name": "Wisconsin Winter Feis",
@@ -126,7 +394,8 @@
   "country": "US",
   "end_date": "2027-01-17",
   "extra": {
-   "registration_closes": "2027-01-04"
+   "registration_closes": "2027-01-04",
+   "registration_status": "Registration opening soon (closed for now)"
   },
   "host": null,
   "name": "St. Brigid's Feis",
@@ -150,7 +419,8 @@
   "country": "US",
   "end_date": "2027-01-30",
   "extra": {
-   "registration_closes": "2027-01-18"
+   "registration_closes": "2027-01-18",
+   "registration_status": "Registration opening soon (closed for now)"
   },
   "host": null,
   "name": "Queen City Mini Feis",
@@ -174,7 +444,8 @@
   "country": "US",
   "end_date": "2027-02-06",
   "extra": {
-   "registration_closes": "2027-01-25"
+   "registration_closes": "2027-01-25",
+   "registration_status": "Registration opening soon (closed for now)"
   },
   "host": null,
   "name": "Raleigh Feis",
@@ -198,7 +469,8 @@
   "country": "US",
   "end_date": "2027-02-07",
   "extra": {
-   "registration_closes": "2027-01-25"
+   "registration_closes": "2027-01-25",
+   "registration_status": "Registration opening soon (closed for now)"
   },
   "host": null,
   "name": "The City of Oaks Feis",
@@ -222,7 +494,8 @@
   "country": "US",
   "end_date": "2027-02-13",
   "extra": {
-   "registration_closes": "2027-02-01"
+   "registration_closes": "2027-02-01",
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "For The Love of Ireland Feis",
@@ -246,7 +519,8 @@
   "country": "US",
   "end_date": "2027-02-14",
   "extra": {
-   "registration_closes": "2027-02-01"
+   "registration_closes": "2027-02-01",
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "Black and White Feis",

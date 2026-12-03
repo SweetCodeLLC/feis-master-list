@@ -114,6 +114,28 @@
   "end_date": "2027-05-23",
   "extra": {},
   "host": null,
+  "name": "Brady Academy Spring Feis",
+  "platform_ids": {},
+  "region": "Western Canada",
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/"
+  },
+  "source": "western_canada",
+  "source_id": "brady-academy-spring-feis-2027-05-21",
+  "source_url": null,
+  "sources": [],
+  "start_date": "2027-05-21",
+  "state": null,
+  "venue": "Double Tree Hilton West",
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": "CA",
+  "end_date": "2027-05-23",
+  "extra": {},
+  "host": null,
   "name": "West Coast Championships & Penk O\u2019Donnell Spring Feis",
   "platform_ids": {},
   "region": "Western Canada",
