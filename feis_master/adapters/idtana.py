@@ -149,7 +149,7 @@ class IdtanaAdapter(Adapter):
             if not data:
                 break
             for d in data:
-                items.append({"id": str(d["id"]), "link": d["link"],
+                items.append({"id": str(d["id"]), "link": d["link"], "modified": d.get("modified") or None,
                               "title": re.sub(r"<[^>]+>", "", d.get("title", {}).get("rendered", ""))})
             hdrs = {k.lower(): v for k, v in r.headers.items()}   # runners may lowercase names
             try:
@@ -178,13 +178,17 @@ class IdtanaAdapter(Adapter):
                 root = ET.fromstring(r.text.encode("utf-8"))
             except ET.ParseError:
                 continue
-            for loc in root.iter():
-                if loc.tag.endswith("}loc") and loc.text:
-                    t = loc.text.strip()
-                    if t.endswith(".xml"):
-                        queue.append(t)
-                    elif "/events/" in t:
-                        items.append({"id": t.rstrip("/").rsplit("/", 1)[-1], "link": t, "title": None})
+            for node in root.iter():
+                if not node.tag.endswith(("}url", "}sitemap")):
+                    continue
+                loc = next((c.text.strip() for c in node if c.tag.endswith("}loc") and c.text), None)
+                mod = next((c.text.strip() for c in node if c.tag.endswith("}lastmod") and c.text), None)
+                if not loc:
+                    continue
+                if loc.endswith(".xml"):
+                    queue.append(loc)
+                elif "/events/" in loc:      # lastmod: when the page was last edited (see _reused)
+                    items.append({"id": loc.rstrip("/").rsplit("/", 1)[-1], "link": loc, "title": None, "modified": mod})
         return items
 
     def fetch(self, client: Client, previous: dict[str, dict]) -> list[Feis]:
@@ -201,8 +205,8 @@ class IdtanaAdapter(Adapter):
         out: list[Feis] = []
         for it in items:
             prev = previous.get(it["id"])
-            if prev and (prev.get("end_date") or prev.get("start_date") or "9999") < cutoff:
-                out.append(Feis.from_dict(prev))        # long past: don't refetch
+            if prev and (prev.get("end_date") or prev.get("start_date") or "9999") < cutoff and not _reused(prev, it):
+                out.append(Feis.from_dict(prev))        # long past and untouched since: don't refetch
                 continue
             try:
                 page = client.get(it["link"])
@@ -217,5 +221,25 @@ class IdtanaAdapter(Adapter):
             f = parse_detail(page.text, it["link"], it.get("title"))
             if f:
                 f.source_id = it["id"]
+                if it.get("modified"):
+                    f.extra[MODIFIED] = it["modified"]
                 out.append(f)
         return out
+
+
+# When IDTANA last edited an event page (from the REST list), kept in the snapshot only: merge drops it.
+MODIFIED = "page_modified"
+
+
+def _reused(prev: dict, it: dict) -> bool:
+    """A past event's page edited since we read it. IDTANA reuses one page per feis for the next year's
+    edition (san-diego-winter-feis-2 went from Feb 2026 to Feb 2027), so a past date is no reason to skip it.
+    A snapshot from before this was stored has no edit time: then re-read it if the page was edited after
+    the feis it showed, which is what a reused page looks like (and leaves the hundreds of others alone)."""
+    mod = it.get("modified")
+    if not mod:
+        return False
+    seen = (prev.get("extra") or {}).get(MODIFIED)
+    if seen:
+        return mod != seen
+    return mod[:10] > (prev.get("end_date") or prev.get("start_date") or "9999")

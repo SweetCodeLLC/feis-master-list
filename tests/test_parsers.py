@@ -218,3 +218,75 @@ def test_merge_keeps_same_name_feiseanna_in_different_countries_apart():
     out = merge([(5, us), (30, ca)])
     assert len(out) == 2
     assert next(f for f in out if f.source == "feisworx").region is None
+
+
+def test_idtana_rereads_a_past_page_reused_for_next_year():
+    """IDTANA keeps one page per feis and changes its date for the next edition. A past page is skipped
+    only while it is untouched; edited after the feis it showed, it is read again."""
+    from feis_master.adapters.idtana import IdtanaAdapter, MODIFIED
+    page27 = IDTANA_HTML.replace("St. Ambrose Fall Feis 2026", "Reused Feis").replace("October 3, 2026", "February 13, 2027")
+    rest = [
+        {"id": 1, "link": "https://idtana.org/events/reused/", "title": {"rendered": "Reused Feis"}, "modified": "2026-10-20T09:00:00"},
+        {"id": 2, "link": "https://idtana.org/events/old/", "title": {"rendered": "Old Feis"}, "modified": "2023-10-01T09:00:00"},
+        {"id": 3, "link": "https://idtana.org/events/seen/", "title": {"rendered": "Seen Feis"}, "modified": "2025-09-01T09:00:00"},
+    ]
+    fetched = []
+
+    class C:
+        def get(self, url):
+            if "wp-json" in url:
+                return Page(url, 200, json.dumps(rest), {"X-WP-TotalPages": "1"})
+            fetched.append(url)
+            return Page(url, 200, page27)
+    previous = {
+        "1": {"name": "Reused Feis", "start_date": "2026-02-07", "source_id": "1", "extra": {}},             # edited after it
+        "2": {"name": "Old Feis", "start_date": "2023-11-04", "source_id": "2", "extra": {}},                # edited before it
+        "3": {"name": "Seen Feis", "start_date": "2025-08-30", "source_id": "3", "extra": {MODIFIED: "2025-09-01T09:00:00"}},
+    }
+    out = {f.source_id: f for f in IdtanaAdapter("idtana", 10, {}).fetch(C(), previous)}
+    assert fetched == ["https://idtana.org/events/reused/"]
+    assert out["1"].start_date == "2027-02-13" and out["1"].extra[MODIFIED] == "2026-10-20T09:00:00"
+    assert out["2"].start_date == "2023-11-04" and out["3"].start_date == "2025-08-30"
+    rest[2]["modified"] = "2026-11-30T09:00:00"                      # edited again since we stored it
+    fetched.clear()
+    IdtanaAdapter("idtana", 10, {}).fetch(C(), previous)
+    assert "https://idtana.org/events/seen/" in fetched
+    assert "page_modified" not in merge([(10, out["1"])])[0].extra    # bookkeeping stays out of the feed
+
+
+def test_idtana_sitemap_carries_lastmod():
+    """IDTANA's REST list answers 401 since late 2026, so events come from the sitemap, lastmod included."""
+    from feis_master.adapters.idtana import IdtanaAdapter
+    index = ('<?xml version="1.0"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+             '<sitemap><loc>https://idtana.org/wp-sitemap-posts-events-1.xml</loc></sitemap></sitemapindex>')
+    events = ('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+              '<url><loc>https://idtana.org/events/san-diego-winter-feis-2/</loc><lastmod>2026-12-02T14:59:09-05:00</lastmod></url>'
+              '<url><loc>https://idtana.org/events/no-date/</loc></url></urlset>')
+
+    class C:
+        def sitemaps(self, base):
+            return ["https://idtana.org/wp-sitemap.xml"]
+        def get(self, url):
+            return Page(url, 200, index if url.endswith("wp-sitemap.xml") else events)
+    items = IdtanaAdapter("idtana", 10, {})._enumerate_sitemap(C())
+    assert items == [
+        {"id": "san-diego-winter-feis-2", "link": "https://idtana.org/events/san-diego-winter-feis-2/", "title": None, "modified": "2026-12-02T14:59:09-05:00"},
+        {"id": "no-date", "link": "https://idtana.org/events/no-date/", "title": None, "modified": None},
+    ]
+
+
+def test_merge_joins_same_city_same_day_under_different_names():
+    idt = Feis(name="Marquette University Grade Exams", start_date="2026-12-12", city="Milwaukee", state="WI",
+               region="Mid America", source="idtana")
+    fw = Feis(name="AMCO Marquette Grade Exams", start_date="2026-12-12", city="Milwaukee", state="WI", source="feisworx")
+    feis = Feis(name="Marquette Winter Feis", start_date="2026-12-12", city="Milwaukee", state="WI", source="idtana")
+    out = merge([(10, idt), (5, fw), (10, feis)])
+    assert len(out) == 2                                   # the exams joined; the feis that day stays its own
+    ex = next(f for f in out if "Exams" in f.name)
+    assert (ex.source, ex.region) == ("feisworx", "Mid America")
+
+
+def test_merge_keeps_a_mini_feis_apart_from_the_oireachtas_around_it():
+    o = Feis(name="2026 Southern Region Oireachtas", start_date="2026-12-04", end_date="2026-12-06", city="Dallas", state="TX", source="quickfeis")
+    m = Feis(name="IDTANA Southern Region Mini Feis", start_date="2026-12-06", city="Dallas", state="TX", source="quickfeis")
+    assert len(merge([(6, o), (6, m)])) == 2
