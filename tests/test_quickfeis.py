@@ -229,3 +229,12 @@ def test_upcoming_feis_heading_since_redesign():
     got = sorted((f.name, f.start_date, f.end_date) for f in recs)
     assert got == [("Chicago Feis", "2027-05-29", "2027-05-30"), ("West Virginia Feis", "2027-03-20", "2027-03-20")], got
     assert not warns
+
+
+def test_city_trailing_comma_is_dropped():
+    from feis_master.adapters.quickfeis import _venue
+    block = ["FEIS VENUE", "Expo Center", "215 E Division Rd,", "Valparaiso,", "IN", "46383", "United States"]
+    v = _venue(block)
+    assert v["city"] == "Valparaiso"
+    assert v["address"] == "215 E Division Rd"
+    assert v["state"] == "IN"

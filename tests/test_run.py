@@ -53,7 +53,7 @@ def test_end_to_end_and_failure_keeps_snapshot(tmp_path, monkeypatch):
     assert runmod.main(args) == 0
     master = json.loads((data / "feiseanna.json").read_text())
     names = [f["name"] for f in master["feiseanna"]]
-    assert "St. Ambrose Fall Feis 2026" in names and "Feis On The Gulf 2027" in names
+    assert "St. Ambrose Fall Feis 2026" in names and "Feis On The Gulf" in names
     assert (data / "feiseanna.csv").exists()
     assert (data / "sources" / "feisworx.json").exists()
 
@@ -61,4 +61,4 @@ def test_end_to_end_and_failure_keeps_snapshot(tmp_path, monkeypatch):
     monkeypatch.setattr("feis_master.http.Client.get", fake_get_factory(fail_feisworx=True))
     assert runmod.main(args) == 0
     master2 = json.loads((data / "feiseanna.json").read_text())
-    assert "Feis On The Gulf 2027" in [f["name"] for f in master2["feiseanna"]]
+    assert "Feis On The Gulf" in [f["name"] for f in master2["feiseanna"]]

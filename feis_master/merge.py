@@ -12,6 +12,11 @@ from .schema import Feis, name_tokens
 
 # Sources whose source_id is the platform's own feis id (FeisWorx: syllabus.php?feis=<id>).
 ID_SOURCES = {"feisworx"}
+# The registration sites themselves. They are listed first (config priority), and when one of them has the
+# feis, whether entries are open comes from it alone: another list's "open" never fills in a gap it left
+# (a QuickFeis feis with its open date still "TBD" stays without a status).
+PLATFORMS = {"feisworx", "quickfeis"}
+REG_KEYS = {"registration_status", "registration_opens", "registration_closes"}
 
 
 def _same(a: Feis, b: Feis) -> bool:
@@ -21,6 +26,8 @@ def _same(a: Feis, b: Feis) -> bool:
     if not (a.start_date <= b_end and b.start_date <= a_end):   # date ranges must overlap
         return False
     if a.state and b.state and a.state != b.state:
+        return False
+    if a.country and b.country and a.country != b.country:   # a Canadian list has no state to compare
         return False
     ta, tb = name_tokens(a.name), name_tokens(b.name)
     if not ta or not tb:
@@ -40,6 +47,8 @@ def _absorb(base: Feis, other: Feis) -> None:
     for plat, pid in other.platform_ids.items():
         base.platform_ids.setdefault(plat, pid)
     for k, v in other.extra.items():
+        if k in REG_KEYS and base.source in PLATFORMS and other.source not in PLATFORMS:
+            continue
         base.extra.setdefault(k, v)
     for s in other.sources:
         if s not in base.sources:

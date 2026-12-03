@@ -39,6 +39,7 @@ def parse_table(html: str, page_url: str) -> list[Feis]:
             continue
         bold = first.find(["b", "strong"])
         name = (bold.get_text(" ", strip=True) if bold else (lines[loc_i - 1] if loc_i else "")).strip()
+        name = re.sub(r"\s+(19|20)\d{2}$", "", name)   # FeisWorx ends every name with its year
         if not name:
             continue
         state, country = norm_state(m["st"])

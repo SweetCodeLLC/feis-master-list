@@ -100,6 +100,8 @@ def _venue(block: list[str]) -> dict:
                 out["city"], out["state"], out["zip"] = seg[-3], seg[-2], seg[-1]
             elif len(seg) == 3:
                 out["venue"], out["city"], out["state"] = seg
+            if out.get("city"):                  # QuickFeis types "Valparaiso," on some feiseanna
+                out["city"] = out["city"].rstrip(", ").strip() or None
             out["country_name"] = block[c]
             break
     return out
