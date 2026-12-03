@@ -7,6 +7,8 @@ Server-rendered ASP.NET page. Two kinds of content are read from its text:
     weekday + dd-Mon-yyyy lines, and a FEIS/OIREACHTAS VENUE block (name, street, city,
     state, zip, country).
 Aggregate registration counts shown on the page are ignored on purpose.
+Each detail panel's registration button says whether entries are taken yet ("LOGIN TO REGISTER")
+or not ("REGISTRATION OPENING SOON"); that goes in extra["registration_status"].
 
 NOTE: the page footer links a Terms of Use that has not been reviewed, so this source is
 disabled in config/sources.yml until someone has read it.
@@ -103,6 +105,42 @@ def _venue(block: list[str]) -> dict:
     return out
 
 
+BUTTON_ID = re.compile(r"ListViewActive(Feis|Oireachtas)_ButtonRegistration_(\d+)$")
+# The button text, as the status sentence the feed carries. Apps read "closed" before "open", so the
+# opening-soon one reads as closed (no entries taken yet) to an app that knows nothing more.
+STATUS = (
+    ("OPENING SOON", "Registration opening soon (closed for now)"),
+    ("CLOSED", "Registration is closed"),
+    ("LOGIN TO REGISTER", "Registration is open"),
+    ("REGISTER", "Registration is open"),
+)
+
+
+def _key(name: str, start: str) -> tuple[str, str]:
+    return re.sub(r"\W+", "", name.lower()), start
+
+
+def registration_status(html: str) -> dict[tuple[str, str], str]:
+    """(normalized name, start date) -> status sentence, from each detail panel's registration
+    button. Buttons that say nothing about entries (results, the Oireachtas portal) are left out."""
+    soup = BeautifulSoup(html, "html.parser")
+
+    def label(kind: str, field: str, n: str) -> str:
+        el = soup.find(id=f"ContentPlaceHolderBody_ListViewActive{kind}_{field}_{n}")
+        return el.get_text(" ", strip=True) if el else ""
+
+    out: dict[tuple[str, str], str] = {}
+    for b in soup.find_all("input", id=BUTTON_ID):
+        kind, n = BUTTON_ID.search(b["id"]).groups()
+        value = (b.get("value") or "").upper()
+        status = next((s for k, s in STATUS if k in value), None)
+        start = _dmy(label(kind, "FeisStartDateLabel", n))
+        name = clean_name(label(kind, "FeisNameLabel", n))
+        if status and start and name:
+            out.setdefault(_key(name, start.isoformat()), status)
+    return out
+
+
 def parse_home(html: str, today: dt.date | None = None) -> tuple[list[Feis], list[str]]:
     today = today or dt.date.today()
     lines = page_lines(html)
@@ -110,7 +148,7 @@ def parse_home(html: str, today: dt.date | None = None) -> tuple[list[Feis], lis
     found: dict[tuple[str, str], Feis] = {}
 
     def add(f: Feis) -> None:
-        key = (re.sub(r"\W+", "", f.name.lower()), f.start_date)
+        key = _key(f.name, f.start_date)
         cur = found.get(key)
         if not cur:
             found[key] = f
@@ -177,7 +215,11 @@ def parse_home(html: str, today: dt.date | None = None) -> tuple[list[Feis], lis
         add(f)
 
     recs = list(found.values())
+    statuses = registration_status(html)
     for f in recs:
+        st = statuses.get(_key(f.name, f.start_date))
+        if st:
+            f.extra["registration_status"] = st
         f.source_id = f"{re.sub(r'[^a-z0-9]+', '-', f.name.lower()).strip('-')}-{f.start_date}"
     return recs, warnings
 

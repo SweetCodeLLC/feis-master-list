@@ -191,3 +191,30 @@ def test_infer_dates_edge_cases():
     assert infer_dates("Feb 29", "Tuesday", dt.date(2027, 11, 8))[0] == dt.date(2028, 2, 29)   # leap year skip
     assert infer_dates("garbage", "Sat", TODAY) is None
     assert clean_name("Bell Feis") == "Bell Feis"
+
+
+def _panel(n: int, name: str, start: str, button: str) -> str:
+    p = "ContentPlaceHolderBody_ListViewActiveFeis"
+    return (f'<div><span id="{p}_FeisNameLabel_{n}">{name}</span></div>'
+            f'<div>Mid America - United States</div><div>Saturday</div>'
+            f'<div><span id="{p}_FeisStartDateLabel_{n}">{start}</span></div>'
+            f'<div>ONLINE REGISTRATION CLOSES:</div><div>04-Jan-2027</div>'
+            f'<input type="submit" value="{button}" id="{p}_ButtonRegistration_{n}" disabled="disabled" />'
+            f'<input type="submit" value="{button}" id="{p}_ButtonRegistration2_{n}" disabled="disabled" />')
+
+
+def test_registration_button_sets_status():
+    page = ("<div>Welcome to QuickFeis!</div>"
+            + _panel(0, "Pittsburgh Winter Feis", "26-Dec-2026", "LOGIN TO REGISTER")
+            + _panel(1, "Wisconsin Winter Feis", "16-Jan-2027", "REGISTRATION OPENING SOON")
+            + _panel(2, "Chicago Autumn Feis", "08-Nov-2026", "SHOW FEIS RESULTS"))
+    recs, warns = parse_home(page, dt.date(2026, 11, 1))
+    by = {f.name: f.extra.get("registration_status") for f in recs}
+    assert by == {
+        "Pittsburgh Winter Feis": "Registration is open",
+        "Wisconsin Winter Feis": "Registration opening soon (closed for now)",
+        "Chicago Autumn Feis": None,
+    }, by
+    # An app that reads "closed" before "open" shows the opening-soon feis as closed, not open.
+    soon = by["Wisconsin Winter Feis"].lower()
+    assert "closed" in soon and "soon" in soon
