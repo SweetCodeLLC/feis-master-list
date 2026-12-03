@@ -13,8 +13,8 @@ sources:
   feisworx:
     adapter: feisworx
     enabled: true
-    priority: 20
-    url: https://www.feisworx.com/feisinfo.php
+    priority: 5                 # the registration sites (FeisWorx 5, QuickFeis 6) win over IDTANA and the
+    url: https://www.feisworx.com/feisinfo.php   # regional lists: they know what is open (user, 2026-12-02)
     # No robots.txt / terms page found. Registrant lists and registrar e-mails are never read.
 
   # IDTANA regional pages (plain-text calendars). Never use their iCal/ICS exports: robots disallow.
@@ -47,7 +47,7 @@ sources:
   quickfeis:
     adapter: quickfeis
     enabled: true               # home page only; Terms of Use page was blank when reviewed
-    priority: 40                # (2026-11-08). Re-check periodically. robots.txt is still honored.
+    priority: 6                 # (2026-11-08). Re-check periodically. robots.txt is still honored.
 
   ifeis:
     adapter: ifeis              # ifeis.net; list is JavaScript-rendered

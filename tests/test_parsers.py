@@ -74,7 +74,7 @@ def test_idtana_range_canada_and_url_repair():
 
 def test_feisworx_rows():
     rows = parse_table(FEISWORX_HTML, "https://www.feisworx.com/feisinfo.php")
-    assert [r.name for r in rows] == ["CO State Championships 2026", "Feis On The Gulf 2027"]
+    assert [r.name for r in rows] == ["CO State Championships", "Feis On The Gulf"]   # the year FeisWorx adds is dropped
     a, b = rows
     assert (a.city, a.state, a.start_date) == ("Brighton", "CO", "2026-11-07")
     assert a.source_id == "2421" and a.extra["registration_status"] == "Registration is CLOSED"
@@ -185,3 +185,36 @@ def test_feisworx_reports_unparsed_ids():
     ad = FeisworxAdapter("feisworx", 20, {})
     ad.fetch(C(), {})
     assert any("2499" in w for w in ad.warnings)
+
+
+def test_registration_sites_win_over_idtana():
+    """FeisWorx / QuickFeis first (config priority 5 / 6, IDTANA 10): their name and status win, and IDTANA only
+    fills what they left empty, never whether entries are open."""
+    import yaml
+    from pathlib import Path
+    prio = {k: v["priority"] for k, v in yaml.safe_load(Path("config/sources.yml").read_text())["sources"].items()}
+    assert prio["feisworx"] < prio["idtana"] and prio["quickfeis"] < prio["idtana"]
+    assert all(prio["quickfeis"] < p for k, p in prio.items() if k not in ("feisworx", "quickfeis"))
+
+    idt = Feis(name="North Coast Feis", start_date="2027-02-06", state="OH", region="Mid America",
+               venue="Hotel Cleveland", source="idtana", extra={"registration_status": "Registration is Open"})
+    fw = Feis(name="The North Coast Feis", start_date="2027-02-06", state="OH", source="feisworx",
+              extra={"registration_status": "Registration is CLOSED"})
+    qf = Feis(name="Chicago Feis", start_date="2027-05-29", state="IL", source="quickfeis")      # open date TBD
+    idt2 = Feis(name="Chicago Feis", start_date="2027-05-29", state="IL", source="idtana", venue="Hall",
+                extra={"registration_status": "Registration is Open", "registration_closes": "2027-05-01"})
+    out = merge([(prio["idtana"], idt), (prio["feisworx"], fw), (prio["quickfeis"], qf), (prio["idtana"], idt2)])
+    nc = next(f for f in out if "North Coast" in f.name)
+    assert (nc.name, nc.source, nc.extra["registration_status"]) == ("The North Coast Feis", "feisworx", "Registration is CLOSED")
+    assert (nc.region, nc.venue) == ("Mid America", "Hotel Cleveland")       # gaps still filled from IDTANA
+    chi = next(f for f in out if f.name == "Chicago Feis")
+    assert chi.source == "quickfeis" and chi.venue == "Hall"
+    assert "registration_status" not in chi.extra and "registration_closes" not in chi.extra
+
+
+def test_merge_keeps_same_name_feiseanna_in_different_countries_apart():
+    ca = Feis(name="Feile Nollaig", start_date="2026-12-05", country="CA", region="Eastern Canada", source="eastern_canada")
+    us = Feis(name="Feile na Nollaig", start_date="2026-12-05", state="CA", country="US", city="Rancho Mirage", source="feisworx")
+    out = merge([(5, us), (30, ca)])
+    assert len(out) == 2
+    assert next(f for f in out if f.source == "feisworx").region is None
