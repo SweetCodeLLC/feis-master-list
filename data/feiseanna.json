@@ -1,5 +1,5 @@
 {
- "count": 65,
+ "count": 63,
  "feiseanna": [
   {
    "address": "2201 N Stemmons Freeway",
@@ -29,62 +29,6 @@
    "start_date": "2026-12-04",
    "state": "TX",
    "venue": "Hilton Anatole",
-   "website": null
-  },
-  {
-   "address": null,
-   "city": "Rancho Mirage",
-   "country": "US",
-   "end_date": "2026-12-05",
-   "extra": {
-    "registration_status": "Registration is CLOSED"
-   },
-   "host": "Claddagh School of Irish Dancing",
-   "name": "Feile na Nollaig",
-   "platform_ids": {
-    "feisworx": "2425"
-   },
-   "region": null,
-   "registration_links": {
-    "feisworx": "https://www.feisworx.com/feisinfo.php"
-   },
-   "source": "feisworx",
-   "source_id": "2425",
-   "source_url": "https://www.feisworx.com/feisinfo.php",
-   "sources": [
-    {
-     "source": "feisworx",
-     "url": "https://www.feisworx.com/feisinfo.php"
-    }
-   ],
-   "start_date": "2026-12-05",
-   "state": "CA",
-   "venue": null,
-   "website": null
-  },
-  {
-   "address": null,
-   "city": null,
-   "country": "CA",
-   "end_date": "2026-12-05",
-   "extra": {},
-   "host": null,
-   "name": "Feile Nollaig",
-   "platform_ids": {},
-   "region": "Eastern Canada",
-   "registration_links": {},
-   "source": "eastern_canada",
-   "source_id": "feile-nollaig-2026-12-05",
-   "source_url": null,
-   "sources": [
-    {
-     "source": "eastern_canada",
-     "url": null
-    }
-   ],
-   "start_date": "2026-12-05",
-   "state": null,
-   "venue": null,
    "website": null
   },
   {
