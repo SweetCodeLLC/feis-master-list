@@ -1,126 +1,6 @@
 {
- "count": 63,
+ "count": 61,
  "feiseanna": [
-  {
-   "address": "2201 N Stemmons Freeway",
-   "city": "Dallas",
-   "country": "US",
-   "end_date": "2026-12-06",
-   "extra": {
-    "registration_closes": "2026-10-01",
-    "registration_opens": "2026-09-01"
-   },
-   "host": null,
-   "name": "2026 Southern Region Oireachtas",
-   "platform_ids": {},
-   "region": "Southern",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "2026-southern-region-oireachtas-2026-12-04",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2026-12-04",
-   "state": "TX",
-   "venue": "Hilton Anatole",
-   "website": null
-  },
-  {
-   "address": "2201 N Stemmons Freeway",
-   "city": "Dallas",
-   "country": "US",
-   "end_date": "2026-12-06",
-   "extra": {
-    "id_match": {
-     "quickfeis": "name+year"
-    },
-    "registration_closes": "2026-11-03"
-   },
-   "host": null,
-   "name": "IDTANA Southern Region Mini Feis",
-   "platform_ids": {
-    "quickfeis": "1792"
-   },
-   "region": "Southern",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "idtana-southern-region-mini-feis-2026-12-06",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2026-12-06",
-   "state": "TX",
-   "venue": "Hilton Anatole",
-   "website": null
-  },
-  {
-   "address": "Franklin Street",
-   "city": "Hanson",
-   "country": "US",
-   "end_date": "2026-12-06",
-   "extra": {},
-   "host": "Haley School and Heavey Quinn School",
-   "name": "Realt na Nollag Feis (Christmas Star Feis)",
-   "platform_ids": {},
-   "region": "New England",
-   "registration_links": {},
-   "source": "new_england",
-   "source_id": "realt-na-nollag-feis-christmas-star-feis-2026-12-06",
-   "source_url": null,
-   "sources": [
-    {
-     "source": "new_england",
-     "url": null
-    }
-   ],
-   "start_date": "2026-12-06",
-   "state": "MA",
-   "venue": "Whitman Hanson Regional High School",
-   "website": "http://www.heaveyquinn.com"
-  },
-  {
-   "address": null,
-   "city": "Rancho Mirage",
-   "country": "US",
-   "end_date": "2026-12-06",
-   "extra": {
-    "registration_status": "Registration is CLOSED"
-   },
-   "host": "Claddagh School of Irish Dancing",
-   "name": "The Christmas Feis",
-   "platform_ids": {
-    "feisworx": "2426"
-   },
-   "region": null,
-   "registration_links": {
-    "feisworx": "https://www.feisworx.com/feisinfo.php"
-   },
-   "source": "feisworx",
-   "source_id": "2426",
-   "source_url": "https://www.feisworx.com/feisinfo.php",
-   "sources": [
-    {
-     "source": "feisworx",
-     "url": "https://www.feisworx.com/feisinfo.php"
-    }
-   ],
-   "start_date": "2026-12-06",
-   "state": "CA",
-   "venue": null,
-   "website": null
-  },
   {
    "address": "1250 W Wisconsin Ave",
    "city": "Milwaukee",
@@ -1249,6 +1129,60 @@
    "state": null,
    "venue": "Westin Hotel Downtown Edmonton",
    "website": "https://www.mattierin.ca/feisinthewest"
+  },
+  {
+   "address": "55 Coe Dr",
+   "city": "Durham",
+   "country": "US",
+   "end_date": "2027-04-24",
+   "extra": {},
+   "host": "McDonough-Grimes Irish Dance",
+   "name": "The Isles of Shoals Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {
+    "planxti": "https://events.planxti.com"
+   },
+   "source": "idtana",
+   "source_id": "the-isles-of-shoals-feis-3",
+   "source_url": "https://idtana.org/events/the-isles-of-shoals-feis-3/",
+   "sources": [
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/the-isles-of-shoals-feis-3/"
+    }
+   ],
+   "start_date": "2027-04-24",
+   "state": "NH",
+   "venue": "Oyster River High School",
+   "website": "https://nhfeis.org"
+  },
+  {
+   "address": "55 Coe Dr",
+   "city": "Durham",
+   "country": "US",
+   "end_date": "2027-04-25",
+   "extra": {},
+   "host": "McDonough-Grimes Irish Dance",
+   "name": "The Great Bay Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {
+    "planxti": "https://events.planxti.com"
+   },
+   "source": "idtana",
+   "source_id": "the-great-bay-feis-3",
+   "source_url": "https://idtana.org/events/the-great-bay-feis-3/",
+   "sources": [
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/the-great-bay-feis-3/"
+    }
+   ],
+   "start_date": "2027-04-25",
+   "state": "NH",
+   "venue": "Oyster River High School",
+   "website": "https://nhfeis.com"
   },
   {
    "address": null,

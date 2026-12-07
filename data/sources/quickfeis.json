@@ -290,30 +290,6 @@
   "website": null
  },
  {
-  "address": "2201 N Stemmons Freeway",
-  "city": "Dallas",
-  "country": "US",
-  "end_date": "2026-12-06",
-  "extra": {
-   "registration_closes": "2026-11-03"
-  },
-  "host": null,
-  "name": "IDTANA Southern Region Mini Feis",
-  "platform_ids": {},
-  "region": "Southern",
-  "registration_links": {
-   "quickfeis": "https://www.quickfeis.com/"
-  },
-  "source": "quickfeis",
-  "source_id": "idtana-southern-region-mini-feis-2026-12-06",
-  "source_url": "https://www.quickfeis.com/",
-  "sources": [],
-  "start_date": "2026-12-06",
-  "state": "TX",
-  "venue": "Hilton Anatole",
-  "website": null
- },
- {
   "address": "1111 Airport Boulevard",
   "city": "Coraopolis",
   "country": "US",

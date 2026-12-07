@@ -7916,5 +7916,53 @@
   "state": "AK",
   "venue": "North Star Elementary School",
   "website": "https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/alaska-state-feis"
+ },
+ {
+  "address": "55 Coe Dr",
+  "city": "Durham",
+  "country": "US",
+  "end_date": "2027-04-24",
+  "extra": {
+   "page_modified": "2026-12-06T21:30:04-05:00"
+  },
+  "host": "McDonough-Grimes Irish Dance",
+  "name": "The Isles of Shoals Feis",
+  "platform_ids": {},
+  "region": "New England",
+  "registration_links": {
+   "planxti": "https://events.planxti.com"
+  },
+  "source": "idtana",
+  "source_id": "the-isles-of-shoals-feis-3",
+  "source_url": "https://idtana.org/events/the-isles-of-shoals-feis-3/",
+  "sources": [],
+  "start_date": "2027-04-24",
+  "state": "NH",
+  "venue": "Oyster River High School",
+  "website": "https://nhfeis.org"
+ },
+ {
+  "address": "55 Coe Dr",
+  "city": "Durham",
+  "country": "US",
+  "end_date": "2027-04-25",
+  "extra": {
+   "page_modified": "2026-12-06T21:32:57-05:00"
+  },
+  "host": "McDonough-Grimes Irish Dance",
+  "name": "The Great Bay Feis",
+  "platform_ids": {},
+  "region": "New England",
+  "registration_links": {
+   "planxti": "https://events.planxti.com"
+  },
+  "source": "idtana",
+  "source_id": "the-great-bay-feis-3",
+  "source_url": "https://idtana.org/events/the-great-bay-feis-3/",
+  "sources": [],
+  "start_date": "2027-04-25",
+  "state": "NH",
+  "venue": "Oyster River High School",
+  "website": "https://nhfeis.com"
  }
 ]
