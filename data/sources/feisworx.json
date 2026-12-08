@@ -3,30 +3,6 @@
   "address": null,
   "city": "Rancho Mirage",
   "country": "US",
-  "end_date": "2026-12-05",
-  "extra": {
-   "registration_status": "Registration is CLOSED"
-  },
-  "host": "Claddagh School of Irish Dancing",
-  "name": "Feile na Nollaig",
-  "platform_ids": {},
-  "region": null,
-  "registration_links": {
-   "feisworx": "https://www.feisworx.com/feisinfo.php"
-  },
-  "source": "feisworx",
-  "source_id": "2425",
-  "source_url": "https://www.feisworx.com/feisinfo.php",
-  "sources": [],
-  "start_date": "2026-12-05",
-  "state": "CA",
-  "venue": null,
-  "website": null
- },
- {
-  "address": null,
-  "city": "Rancho Mirage",
-  "country": "US",
   "end_date": "2026-12-06",
   "extra": {
    "registration_status": "Registration is CLOSED"
