@@ -265,31 +265,6 @@
   "website": null
  },
  {
-  "address": "2201 N Stemmons Freeway",
-  "city": "Dallas",
-  "country": "US",
-  "end_date": "2026-12-06",
-  "extra": {
-   "registration_closes": "2026-10-01",
-   "registration_opens": "2026-09-01"
-  },
-  "host": null,
-  "name": "2026 Southern Region Oireachtas",
-  "platform_ids": {},
-  "region": "Southern",
-  "registration_links": {
-   "quickfeis": "https://www.quickfeis.com/"
-  },
-  "source": "quickfeis",
-  "source_id": "2026-southern-region-oireachtas-2026-12-04",
-  "source_url": "https://www.quickfeis.com/",
-  "sources": [],
-  "start_date": "2026-12-04",
-  "state": "TX",
-  "venue": "Hilton Anatole",
-  "website": null
- },
- {
   "address": "1111 Airport Boulevard",
   "city": "Coraopolis",
   "country": "US",
@@ -346,7 +321,7 @@
   "end_date": "2027-01-16",
   "extra": {
    "registration_closes": "2027-01-04",
-   "registration_status": "Registration opening soon (closed for now)"
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "Wisconsin Winter Feis",
@@ -371,7 +346,7 @@
   "end_date": "2027-01-17",
   "extra": {
    "registration_closes": "2027-01-04",
-   "registration_status": "Registration opening soon (closed for now)"
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "St. Brigid's Feis",
@@ -421,7 +396,7 @@
   "end_date": "2027-02-06",
   "extra": {
    "registration_closes": "2027-01-25",
-   "registration_status": "Registration opening soon (closed for now)"
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "Raleigh Feis",
@@ -446,7 +421,7 @@
   "end_date": "2027-02-07",
   "extra": {
    "registration_closes": "2027-01-25",
-   "registration_status": "Registration opening soon (closed for now)"
+   "registration_status": "Registration is open"
   },
   "host": null,
   "name": "The City of Oaks Feis",

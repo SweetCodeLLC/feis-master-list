@@ -7964,5 +7964,29 @@
   "state": "NH",
   "venue": "Oyster River High School",
   "website": "https://nhfeis.com"
+ },
+ {
+  "address": "1 Barnard Dr Concert Hall",
+  "city": "Oceanside",
+  "country": "US",
+  "end_date": "2027-06-27",
+  "extra": {
+   "page_modified": "2026-12-08T18:46:43-05:00"
+  },
+  "host": "Doherty Petri School of Irish Dance Saturday: Championships Sunday: Grades",
+  "name": "Doherty Petri San Diego Feis",
+  "platform_ids": {},
+  "region": "Western US",
+  "registration_links": {
+   "feisworx": "http://www.feisworx.com"
+  },
+  "source": "idtana",
+  "source_id": "doherty-petri-san-diego-feis-4",
+  "source_url": "https://idtana.org/events/doherty-petri-san-diego-feis-4/",
+  "sources": [],
+  "start_date": "2027-06-26",
+  "state": "CA",
+  "venue": "MiraCosta Concert Hall",
+  "website": "http://www.sandiegoirishdance.com"
  }
 ]

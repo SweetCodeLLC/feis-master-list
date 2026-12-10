@@ -1,5 +1,5 @@
 {
- "count": 61,
+ "count": 62,
  "feiseanna": [
   {
    "address": "1250 W Wisconsin Ave",
@@ -138,7 +138,7 @@
    "end_date": "2027-01-16",
    "extra": {
     "registration_closes": "2027-01-04",
-    "registration_status": "Registration opening soon (closed for now)"
+    "registration_status": "Registration is open"
    },
    "host": null,
    "name": "Wisconsin Winter Feis",
@@ -203,7 +203,7 @@
    "end_date": "2027-01-17",
    "extra": {
     "registration_closes": "2027-01-04",
-    "registration_status": "Registration opening soon (closed for now)"
+    "registration_status": "Registration is open"
    },
    "host": null,
    "name": "St. Brigid's Feis",
@@ -387,7 +387,7 @@
    "end_date": "2027-02-06",
    "extra": {
     "registration_closes": "2027-01-25",
-    "registration_status": "Registration opening soon (closed for now)"
+    "registration_status": "Registration is open"
    },
    "host": null,
    "name": "Raleigh Feis",
@@ -537,7 +537,7 @@
    "end_date": "2027-02-07",
    "extra": {
     "registration_closes": "2027-01-25",
-    "registration_status": "Registration opening soon (closed for now)"
+    "registration_status": "Registration is open"
    },
    "host": null,
    "name": "The City of Oaks Feis",
@@ -1461,6 +1461,33 @@
    "state": null,
    "venue": "Mount Royal University, Ross Glen Hall",
    "website": null
+  },
+  {
+   "address": "1 Barnard Dr Concert Hall",
+   "city": "Oceanside",
+   "country": "US",
+   "end_date": "2027-06-27",
+   "extra": {},
+   "host": "Doherty Petri School of Irish Dance Saturday: Championships Sunday: Grades",
+   "name": "Doherty Petri San Diego Feis",
+   "platform_ids": {},
+   "region": "Western US",
+   "registration_links": {
+    "feisworx": "http://www.feisworx.com"
+   },
+   "source": "idtana",
+   "source_id": "doherty-petri-san-diego-feis-4",
+   "source_url": "https://idtana.org/events/doherty-petri-san-diego-feis-4/",
+   "sources": [
+    {
+     "source": "idtana",
+     "url": "https://idtana.org/events/doherty-petri-san-diego-feis-4/"
+    }
+   ],
+   "start_date": "2027-06-26",
+   "state": "CA",
+   "venue": "MiraCosta Concert Hall",
+   "website": "http://www.sandiegoirishdance.com"
   },
   {
    "address": null,
