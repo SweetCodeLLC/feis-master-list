@@ -310,5 +310,53 @@
   "state": "MO",
   "venue": null,
   "website": null
+ },
+ {
+  "address": null,
+  "city": "Lake Geneva",
+  "country": "US",
+  "end_date": "2027-02-26",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "Lavin-Cassidy School",
+  "name": "Lavin Cassidy Feis (Friday)",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2440",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-26",
+  "state": "WI",
+  "venue": null,
+  "website": "http://www.lavincassidy.com/"
+ },
+ {
+  "address": null,
+  "city": "Lake Geneva",
+  "country": "US",
+  "end_date": "2027-02-27",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "Lavin-Cassidy School",
+  "name": "Lavin Cassidy Feis (Saturday)",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2442",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-27",
+  "state": "WI",
+  "venue": null,
+  "website": "http://www.lavincassidy.com/"
  }
 ]

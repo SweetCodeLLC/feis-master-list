@@ -1,41 +1,6 @@
 {
- "count": 63,
+ "count": 64,
  "feiseanna": [
-  {
-   "address": "1250 W Wisconsin Ave",
-   "city": "Milwaukee",
-   "country": "US",
-   "end_date": "2026-12-12",
-   "extra": {
-    "registration_status": "Registration is CLOSED"
-   },
-   "host": "American Company of Irish Dance / Marquette",
-   "name": "AMCO Marquette Grade Exams",
-   "platform_ids": {
-    "feisworx": "2430"
-   },
-   "region": "Mid America",
-   "registration_links": {
-    "feisworx": "https://www.feisworx.com/feisinfo.php"
-   },
-   "source": "feisworx",
-   "source_id": "2430",
-   "source_url": "https://www.feisworx.com/feisinfo.php",
-   "sources": [
-    {
-     "source": "feisworx",
-     "url": "https://www.feisworx.com/feisinfo.php"
-    },
-    {
-     "source": "idtana",
-     "url": "https://idtana.org/events/marquette-university-grade-exams/"
-    }
-   ],
-   "start_date": "2026-12-12",
-   "state": "WI",
-   "venue": "Marquette University",
-   "website": "https://sites.google.com/view/marquette-clrgexams"
-  },
   {
    "address": "1111 Airport Boulevard",
    "city": "Coraopolis",
@@ -836,6 +801,68 @@
    "state": "MO",
    "venue": null,
    "website": null
+  },
+  {
+   "address": null,
+   "city": "Lake Geneva",
+   "country": "US",
+   "end_date": "2027-02-26",
+   "extra": {
+    "registration_status": "Registration is Open"
+   },
+   "host": "Lavin-Cassidy School",
+   "name": "Lavin Cassidy Feis (Friday)",
+   "platform_ids": {
+    "feisworx": "2440"
+   },
+   "region": null,
+   "registration_links": {
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
+   },
+   "source": "feisworx",
+   "source_id": "2440",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
+   "sources": [
+    {
+     "source": "feisworx",
+     "url": "https://www.feisworx.com/feisinfo.php"
+    }
+   ],
+   "start_date": "2027-02-26",
+   "state": "WI",
+   "venue": null,
+   "website": "http://www.lavincassidy.com/"
+  },
+  {
+   "address": null,
+   "city": "Lake Geneva",
+   "country": "US",
+   "end_date": "2027-02-27",
+   "extra": {
+    "registration_status": "Registration is Open"
+   },
+   "host": "Lavin-Cassidy School",
+   "name": "Lavin Cassidy Feis (Saturday)",
+   "platform_ids": {
+    "feisworx": "2442"
+   },
+   "region": null,
+   "registration_links": {
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
+   },
+   "source": "feisworx",
+   "source_id": "2442",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
+   "sources": [
+    {
+     "source": "feisworx",
+     "url": "https://www.feisworx.com/feisinfo.php"
+    }
+   ],
+   "start_date": "2027-02-27",
+   "state": "WI",
+   "venue": null,
+   "website": "http://www.lavincassidy.com/"
   },
   {
    "address": null,
