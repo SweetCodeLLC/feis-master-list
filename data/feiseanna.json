@@ -5,41 +5,8 @@
    "address": "1111 Airport Boulevard",
    "city": "Coraopolis",
    "country": "US",
-   "end_date": "2026-12-26",
-   "extra": {
-    "registration_closes": "2026-12-14",
-    "registration_status": "Registration is open"
-   },
-   "host": null,
-   "name": "Pittsburgh Winter Feis",
-   "platform_ids": {},
-   "region": "Mid America",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "pittsburgh-winter-feis-2026-12-26",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2026-12-26",
-   "state": "PA",
-   "venue": "Hyatt Regency",
-   "website": null
-  },
-  {
-   "address": "1111 Airport Boulevard",
-   "city": "Coraopolis",
-   "country": "US",
    "end_date": "2026-12-27",
-   "extra": {
-    "registration_closes": "2026-12-14",
-    "registration_status": "Registration is open"
-   },
+   "extra": {},
    "host": null,
    "name": "Pittsburgh Snow Feis",
    "platform_ids": {},
@@ -48,7 +15,7 @@
     "quickfeis": "https://www.quickfeis.com/"
    },
    "source": "quickfeis",
-   "source_id": "pittsburgh-snow-feis-2026-12-27",
+   "source_id": "pittsburgh-snow-feis-2026-12-14",
    "source_url": "https://www.quickfeis.com/",
    "sources": [
     {
@@ -56,9 +23,90 @@
      "url": "https://www.quickfeis.com/"
     }
    ],
-   "start_date": "2026-12-27",
+   "start_date": "2026-12-14",
    "state": "PA",
    "venue": "Hyatt Regency",
+   "website": null
+  },
+  {
+   "address": "1111 Airport Boulevard",
+   "city": "Coraopolis",
+   "country": "US",
+   "end_date": "2026-12-26",
+   "extra": {},
+   "host": null,
+   "name": "Pittsburgh Winter Feis",
+   "platform_ids": {},
+   "region": "Mid America",
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "pittsburgh-winter-feis-2026-12-14",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2026-12-14",
+   "state": "PA",
+   "venue": "Hyatt Regency",
+   "website": null
+  },
+  {
+   "address": "400 W Wisconsin Ave",
+   "city": "Milwaukee",
+   "country": "US",
+   "end_date": "2027-01-17",
+   "extra": {},
+   "host": null,
+   "name": "St. Brigid's Feis",
+   "platform_ids": {},
+   "region": "Mid America",
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "st-brigid-s-feis-2027-01-04",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-01-04",
+   "state": "WI",
+   "venue": "The Baird Center",
+   "website": null
+  },
+  {
+   "address": "400 W Wisconsin Ave",
+   "city": "Milwaukee",
+   "country": "US",
+   "end_date": "2027-01-16",
+   "extra": {},
+   "host": null,
+   "name": "Wisconsin Winter Feis",
+   "platform_ids": {},
+   "region": "Mid America",
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "wisconsin-winter-feis-2027-01-04",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-01-04",
+   "state": "WI",
+   "venue": "The Baird Center",
    "website": null
   },
   {
@@ -128,36 +176,6 @@
    "website": "https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/portland-new-years-feis"
   },
   {
-   "address": "400 W Wisconsin Ave",
-   "city": "Milwaukee",
-   "country": "US",
-   "end_date": "2027-01-16",
-   "extra": {
-    "registration_closes": "2027-01-04",
-    "registration_status": "Registration is open"
-   },
-   "host": null,
-   "name": "Wisconsin Winter Feis",
-   "platform_ids": {},
-   "region": "Mid America",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "wisconsin-winter-feis-2027-01-16",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2027-01-16",
-   "state": "WI",
-   "venue": "The Baird Center",
-   "website": null
-  },
-  {
    "address": "8235 NE Airport Way",
    "city": "Portland",
    "country": "US",
@@ -193,36 +211,6 @@
    "website": "https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/northwest-winterfeis"
   },
   {
-   "address": "400 W Wisconsin Ave",
-   "city": "Milwaukee",
-   "country": "US",
-   "end_date": "2027-01-17",
-   "extra": {
-    "registration_closes": "2027-01-04",
-    "registration_status": "Registration is open"
-   },
-   "host": null,
-   "name": "St. Brigid's Feis",
-   "platform_ids": {},
-   "region": "Mid America",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "st-brigid-s-feis-2027-01-17",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2027-01-17",
-   "state": "WI",
-   "venue": "The Baird Center",
-   "website": null
-  },
-  {
    "address": "6185 Arapahoe Rd",
    "city": "Boulder",
    "country": "US",
@@ -256,6 +244,33 @@
    "state": "CO",
    "venue": "The Avalon Ballroom",
    "website": "http://cofeis.org"
+  },
+  {
+   "address": "3905 Eastern Avenue",
+   "city": "Cincinnati",
+   "country": "US",
+   "end_date": "2027-01-30",
+   "extra": {},
+   "host": null,
+   "name": "Queen City Mini Feis",
+   "platform_ids": {},
+   "region": "Mid America",
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "queen-city-mini-feis-2027-01-18",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-01-18",
+   "state": "OH",
+   "venue": "Irish Heritage Center of Cincinnati",
+   "website": null
   },
   {
    "address": null,
@@ -320,23 +335,20 @@
    "website": "http://www.scariffschool.com"
   },
   {
-   "address": "3905 Eastern Avenue",
-   "city": "Cincinnati",
+   "address": "4700 Emperor Blvd",
+   "city": "Durham",
    "country": "US",
-   "end_date": "2027-01-30",
-   "extra": {
-    "registration_closes": "2027-01-18",
-    "registration_status": "Registration is open"
-   },
+   "end_date": "2027-02-06",
+   "extra": {},
    "host": null,
-   "name": "Queen City Mini Feis",
+   "name": "Raleigh Feis",
    "platform_ids": {},
-   "region": "Mid America",
+   "region": "Southern",
    "registration_links": {
     "quickfeis": "https://www.quickfeis.com/"
    },
    "source": "quickfeis",
-   "source_id": "queen-city-mini-feis-2027-01-30",
+   "source_id": "raleigh-feis-2027-01-25",
    "source_url": "https://www.quickfeis.com/",
    "sources": [
     {
@@ -344,9 +356,36 @@
      "url": "https://www.quickfeis.com/"
     }
    ],
-   "start_date": "2027-01-30",
-   "state": "OH",
-   "venue": "Irish Heritage Center of Cincinnati",
+   "start_date": "2027-01-25",
+   "state": "NC",
+   "venue": "Sheraton Imperial Hotel Raleigh\u2013Durham",
+   "website": null
+  },
+  {
+   "address": "4700 Emperor Blvd",
+   "city": "Durham",
+   "country": "US",
+   "end_date": "2027-02-07",
+   "extra": {},
+   "host": null,
+   "name": "The City of Oaks Feis",
+   "platform_ids": {},
+   "region": "Southern",
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "the-city-of-oaks-feis-2027-01-25",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-01-25",
+   "state": "NC",
+   "venue": "Sheraton Imperial Hotel Raleigh\u2013Durham",
    "website": null
   },
   {
@@ -377,23 +416,20 @@
    "website": "https://www.westerncanadianopen.com"
   },
   {
-   "address": "4700 Emperor Blvd",
-   "city": "Durham",
+   "address": "215 E Division Rd",
+   "city": "Valparaiso",
    "country": "US",
-   "end_date": "2027-02-06",
-   "extra": {
-    "registration_closes": "2027-01-25",
-    "registration_status": "Registration is open"
-   },
+   "end_date": "2027-02-14",
+   "extra": {},
    "host": null,
-   "name": "Raleigh Feis",
+   "name": "Black and White Feis",
    "platform_ids": {},
-   "region": "Southern",
+   "region": "Mid America",
    "registration_links": {
     "quickfeis": "https://www.quickfeis.com/"
    },
    "source": "quickfeis",
-   "source_id": "raleigh-feis-2027-02-06",
+   "source_id": "black-and-white-feis-2027-02-01",
    "source_url": "https://www.quickfeis.com/",
    "sources": [
     {
@@ -401,9 +437,36 @@
      "url": "https://www.quickfeis.com/"
     }
    ],
-   "start_date": "2027-02-06",
-   "state": "NC",
-   "venue": "Sheraton Imperial Hotel Raleigh\u2013Durham",
+   "start_date": "2027-02-01",
+   "state": "IN",
+   "venue": "Porter County Expo Center",
+   "website": null
+  },
+  {
+   "address": "215 E Division Rd",
+   "city": "Valparaiso",
+   "country": "US",
+   "end_date": "2027-02-13",
+   "extra": {},
+   "host": null,
+   "name": "For The Love of Ireland Feis",
+   "platform_ids": {},
+   "region": "Mid America",
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "for-the-love-of-ireland-feis-2027-02-01",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-02-01",
+   "state": "IN",
+   "venue": "Porter County Expo Center",
    "website": null
   },
   {
@@ -527,36 +590,6 @@
    "website": "https://www.signupgenius.com/go/10C0C49A9AF2DA7FE3-66117523-north"
   },
   {
-   "address": "4700 Emperor Blvd",
-   "city": "Durham",
-   "country": "US",
-   "end_date": "2027-02-07",
-   "extra": {
-    "registration_closes": "2027-01-25",
-    "registration_status": "Registration is open"
-   },
-   "host": null,
-   "name": "The City of Oaks Feis",
-   "platform_ids": {},
-   "region": "Southern",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "the-city-of-oaks-feis-2027-02-07",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2027-02-07",
-   "state": "NC",
-   "venue": "Sheraton Imperial Hotel Raleigh\u2013Durham",
-   "website": null
-  },
-  {
    "address": null,
    "city": "St. Louis",
    "country": "US",
@@ -586,36 +619,6 @@
    "state": "MO",
    "venue": null,
    "website": "http://www.slia.org"
-  },
-  {
-   "address": "215 E Division Rd",
-   "city": "Valparaiso",
-   "country": "US",
-   "end_date": "2027-02-13",
-   "extra": {
-    "registration_closes": "2027-02-01",
-    "registration_status": "Registration is open"
-   },
-   "host": null,
-   "name": "For The Love of Ireland Feis",
-   "platform_ids": {},
-   "region": "Mid America",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "for-the-love-of-ireland-feis-2027-02-13",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2027-02-13",
-   "state": "IN",
-   "venue": "Porter County Expo Center",
-   "website": null
   },
   {
    "address": "4900 Balloon Fiesta Pkwy NE",
@@ -704,36 +707,6 @@
    "start_date": "2027-02-13",
    "state": null,
    "venue": "Richmond Olympic Oval",
-   "website": null
-  },
-  {
-   "address": "215 E Division Rd",
-   "city": "Valparaiso",
-   "country": "US",
-   "end_date": "2027-02-14",
-   "extra": {
-    "registration_closes": "2027-02-01",
-    "registration_status": "Registration is open"
-   },
-   "host": null,
-   "name": "Black and White Feis",
-   "platform_ids": {},
-   "region": "Mid America",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "black-and-white-feis-2027-02-14",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2027-02-14",
-   "state": "IN",
-   "venue": "Porter County Expo Center",
    "website": null
   },
   {
