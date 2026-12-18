@@ -217,6 +217,30 @@
  },
  {
   "address": null,
+  "city": "Albuquerque",
+  "country": "US",
+  "end_date": "2027-02-13",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "McTeggart Irish Dancers",
+  "name": "New Mexico State Championships",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2443",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-13",
+  "state": "NM",
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
   "city": "San Diego",
   "country": "US",
   "end_date": "2027-02-13",
@@ -260,6 +284,30 @@
   "sources": [],
   "start_date": "2027-02-14",
   "state": "CA",
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": "Albuquerque",
+  "country": "US",
+  "end_date": "2027-02-14",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "McTeggart Irish Dancers",
+  "name": "Feis on The Rio Grande",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2444",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-14",
+  "state": "NM",
   "venue": null,
   "website": null
  },

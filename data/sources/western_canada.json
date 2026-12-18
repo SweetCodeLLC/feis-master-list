@@ -327,6 +327,28 @@
   "address": null,
   "city": null,
   "country": "CA",
+  "end_date": "2028-05-07",
+  "extra": {},
+  "host": null,
+  "name": "Mad Hatter Championships",
+  "platform_ids": {},
+  "region": "Western Canada",
+  "registration_links": {
+   "ifeis": "https://www.ifeis.net"
+  },
+  "source": "western_canada",
+  "source_id": "mad-hatter-championships-2028-05-07",
+  "source_url": null,
+  "sources": [],
+  "start_date": "2028-05-07",
+  "state": null,
+  "venue": "Sheraton Vancouver Guildford Hotel",
+  "website": "https://www.steelschoolofirishdance.com/"
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": "CA",
   "end_date": "2026-11-15",
   "extra": {},
   "host": null,
