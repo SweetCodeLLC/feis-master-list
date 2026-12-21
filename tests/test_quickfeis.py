@@ -238,3 +238,19 @@ def test_city_trailing_comma_is_dropped():
     assert v["city"] == "Valparaiso"
     assert v["address"] == "215 E Division Rd"
     assert v["state"] == "IN"
+
+
+def test_registration_closes_label_since_dec_2026_is_not_a_feis_day():
+    # In Dec 2026 "ONLINE REGISTRATION CLOSES:" became "REGISTRATION CLOSES:". Its date (a week before the
+    # feis) must not become the start date.
+    lines = ["Welcome to QuickFeis!", "Dec", "26", "Sat", "6 Days",
+             "Sample Winter Feis", "Mid America - United States", "Saturday", "26-Dec-2026",
+             "REGISTRATION CLOSES:", "18-Dec-2026",
+             "FEIS VENUE", "Sample Hotel", "1 Main Street", "Coraopolis", "PA", "15108", "United States",
+             "LINKS AND ATTACHMENTS",
+             "Sample Winter Feis", "Mid America - United States", "Saturday", "26-Dec-2026",
+             "REGISTRATION CLOSES:", "18-Dec-2026", "STAGE SCHEDULE"]
+    page = "".join(f"<div>{html.escape(ln)}</div>" for ln in lines)
+    recs, _ = parse_home(page, dt.date(2026, 12, 20))
+    got = [(f.name, f.start_date, f.end_date, f.extra.get("registration_closes")) for f in recs]
+    assert got == [("Sample Winter Feis", "2026-12-26", "2026-12-26", "2026-12-18")], got
