@@ -244,6 +244,54 @@
   "address": null,
   "city": null,
   "country": null,
+  "end_date": "2027-09-18",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Pittsburgh Fall Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "pittsburgh-fall-feis-2027-09-18",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-09-18",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-09-19",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Pittsburgh Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "pittsburgh-feis-2027-09-19",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-09-19",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
   "end_date": "2027-11-06",
   "extra": {
    "date_inferred_from_weekday": true
@@ -269,7 +317,10 @@
   "city": "Coraopolis",
   "country": "US",
   "end_date": "2026-12-26",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2026-12-18",
+   "registration_status": "Registration is closed"
+  },
   "host": null,
   "name": "Pittsburgh Winter Feis",
   "platform_ids": {},
@@ -278,10 +329,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "pittsburgh-winter-feis-2026-12-18",
+  "source_id": "pittsburgh-winter-feis-2026-12-26",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2026-12-18",
+  "start_date": "2026-12-26",
   "state": "PA",
   "venue": "Hyatt Regency",
   "website": null
@@ -291,7 +342,10 @@
   "city": "Coraopolis",
   "country": "US",
   "end_date": "2026-12-27",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2026-12-18",
+   "registration_status": "Registration is closed"
+  },
   "host": null,
   "name": "Pittsburgh Snow Feis",
   "platform_ids": {},
@@ -300,10 +354,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "pittsburgh-snow-feis-2026-12-18",
+  "source_id": "pittsburgh-snow-feis-2026-12-27",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2026-12-18",
+  "start_date": "2026-12-27",
   "state": "PA",
   "venue": "Hyatt Regency",
   "website": null
@@ -313,7 +367,10 @@
   "city": "Milwaukee",
   "country": "US",
   "end_date": "2027-01-16",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-01-04",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "Wisconsin Winter Feis",
   "platform_ids": {},
@@ -322,10 +379,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "wisconsin-winter-feis-2027-01-04",
+  "source_id": "wisconsin-winter-feis-2027-01-16",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-01-04",
+  "start_date": "2027-01-16",
   "state": "WI",
   "venue": "The Baird Center",
   "website": null
@@ -335,7 +392,10 @@
   "city": "Milwaukee",
   "country": "US",
   "end_date": "2027-01-17",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-01-04",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "St. Brigid's Feis",
   "platform_ids": {},
@@ -344,10 +404,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "st-brigid-s-feis-2027-01-04",
+  "source_id": "st-brigid-s-feis-2027-01-17",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-01-04",
+  "start_date": "2027-01-17",
   "state": "WI",
   "venue": "The Baird Center",
   "website": null
@@ -357,7 +417,10 @@
   "city": "Cincinnati",
   "country": "US",
   "end_date": "2027-01-30",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-01-18",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "Queen City Mini Feis",
   "platform_ids": {},
@@ -366,10 +429,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "queen-city-mini-feis-2027-01-18",
+  "source_id": "queen-city-mini-feis-2027-01-30",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-01-18",
+  "start_date": "2027-01-30",
   "state": "OH",
   "venue": "Irish Heritage Center of Cincinnati",
   "website": null
@@ -379,7 +442,10 @@
   "city": "Durham",
   "country": "US",
   "end_date": "2027-02-06",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-01-25",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "Raleigh Feis",
   "platform_ids": {},
@@ -388,10 +454,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "raleigh-feis-2027-01-25",
+  "source_id": "raleigh-feis-2027-02-06",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-01-25",
+  "start_date": "2027-02-06",
   "state": "NC",
   "venue": "Sheraton Imperial Hotel Raleigh\u2013Durham",
   "website": null
@@ -401,7 +467,10 @@
   "city": "Durham",
   "country": "US",
   "end_date": "2027-02-07",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-01-25",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "The City of Oaks Feis",
   "platform_ids": {},
@@ -410,10 +479,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "the-city-of-oaks-feis-2027-01-25",
+  "source_id": "the-city-of-oaks-feis-2027-02-07",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-01-25",
+  "start_date": "2027-02-07",
   "state": "NC",
   "venue": "Sheraton Imperial Hotel Raleigh\u2013Durham",
   "website": null
@@ -423,7 +492,10 @@
   "city": "Valparaiso",
   "country": "US",
   "end_date": "2027-02-13",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-02-01",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "For The Love of Ireland Feis",
   "platform_ids": {},
@@ -432,10 +504,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "for-the-love-of-ireland-feis-2027-02-01",
+  "source_id": "for-the-love-of-ireland-feis-2027-02-13",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-02-01",
+  "start_date": "2027-02-13",
   "state": "IN",
   "venue": "Porter County Expo Center",
   "website": null
@@ -445,7 +517,10 @@
   "city": "Valparaiso",
   "country": "US",
   "end_date": "2027-02-14",
-  "extra": {},
+  "extra": {
+   "registration_closes": "2027-02-01",
+   "registration_status": "Registration is open"
+  },
   "host": null,
   "name": "Black and White Feis",
   "platform_ids": {},
@@ -454,10 +529,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "black-and-white-feis-2027-02-01",
+  "source_id": "black-and-white-feis-2027-02-14",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-02-01",
+  "start_date": "2027-02-14",
   "state": "IN",
   "venue": "Porter County Expo Center",
   "website": null

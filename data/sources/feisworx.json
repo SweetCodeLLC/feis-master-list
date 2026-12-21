@@ -337,6 +337,30 @@
  },
  {
   "address": null,
+  "city": "Oregon City",
+  "country": "US",
+  "end_date": "2027-02-20",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "Lauren Mueller",
+  "name": "An Daire Grade Exams",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2445",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-20",
+  "state": "OR",
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
   "city": "Lake Geneva",
   "country": "US",
   "end_date": "2027-02-26",
