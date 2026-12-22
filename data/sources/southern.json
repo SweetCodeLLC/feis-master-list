@@ -133,7 +133,7 @@
   "address": null,
   "city": "Coppell",
   "country": "US",
-  "end_date": null,
+  "end_date": "2027-02-28",
   "extra": {},
   "host": "McTeggart School",
   "name": "Cowtown Feis",
@@ -143,10 +143,10 @@
    "feisworx": "http://www.feisworx.com"
   },
   "source": "southern",
-  "source_id": "cowtown-feis-None",
+  "source_id": "cowtown-feis-2027-02-28",
   "source_url": null,
   "sources": [],
-  "start_date": null,
+  "start_date": "2027-02-28",
   "state": "TX",
   "venue": null,
   "website": null

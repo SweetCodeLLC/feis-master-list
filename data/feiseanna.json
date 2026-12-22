@@ -1,5 +1,5 @@
 {
- "count": 70,
+ "count": 71,
  "feiseanna": [
   {
    "address": "1111 Airport Boulevard",
@@ -986,6 +986,33 @@
   },
   {
    "address": null,
+   "city": "Coppell",
+   "country": "US",
+   "end_date": "2027-02-28",
+   "extra": {},
+   "host": "McTeggart School",
+   "name": "Cowtown Feis",
+   "platform_ids": {},
+   "region": "Southern",
+   "registration_links": {
+    "feisworx": "http://www.feisworx.com"
+   },
+   "source": "southern",
+   "source_id": "cowtown-feis-2027-02-28",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "southern",
+     "url": null
+    }
+   ],
+   "start_date": "2027-02-28",
+   "state": "TX",
+   "venue": null,
+   "website": null
+  },
+  {
+   "address": null,
    "city": null,
    "country": "CA",
    "end_date": "2027-03-07",
@@ -1621,6 +1648,36 @@
    "address": null,
    "city": null,
    "country": null,
+   "end_date": "2027-07-24",
+   "extra": {
+    "date_fixed_by_config": "'Jul 25' on 'Saturday' as printed; date set in config/sources.yml",
+    "date_inferred_from_weekday": true
+   },
+   "host": null,
+   "name": "Tessie Burke Reel Feis",
+   "platform_ids": {},
+   "region": null,
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "tessie-burke-reel-feis-2027-07-24",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-07-24",
+   "state": null,
+   "venue": null,
+   "website": null
+  },
+  {
+   "address": null,
+   "city": null,
+   "country": null,
    "end_date": "2027-07-25",
    "extra": {
     "date_inferred_from_weekday": true
@@ -1634,36 +1691,6 @@
    },
    "source": "quickfeis",
    "source_id": "tessie-burke-jig-feis-2027-07-25",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2027-07-25",
-   "state": null,
-   "venue": null,
-   "website": null
-  },
-  {
-   "address": null,
-   "city": null,
-   "country": null,
-   "end_date": "2027-07-25",
-   "extra": {
-    "date_inferred_from_weekday": true,
-    "date_uncertain": "'Jul 25' on 'Saturday' matches no upcoming year"
-   },
-   "host": null,
-   "name": "Tessie Burke Reel Feis",
-   "platform_ids": {},
-   "region": null,
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "tessie-burke-reel-feis-2027-07-25",
    "source_url": "https://www.quickfeis.com/",
    "sources": [
     {

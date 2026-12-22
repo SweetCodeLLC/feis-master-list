@@ -40,27 +40,5 @@
   "state": "MA",
   "venue": "Natick High School",
   "website": "https://www.facebook.com/profile.php?id=100083347201874"
- },
- {
-  "address": null,
-  "city": "Coppell",
-  "country": "US",
-  "end_date": null,
-  "extra": {},
-  "host": "McTeggart School",
-  "name": "Cowtown Feis",
-  "platform_ids": {},
-  "region": "Southern",
-  "registration_links": {
-   "feisworx": "http://www.feisworx.com"
-  },
-  "source": "southern",
-  "source_id": "cowtown-feis-None",
-  "source_url": null,
-  "sources": [],
-  "start_date": null,
-  "state": "TX",
-  "venue": null,
-  "website": null
  }
 ]

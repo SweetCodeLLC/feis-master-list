@@ -219,10 +219,10 @@
   "address": null,
   "city": null,
   "country": null,
-  "end_date": "2027-07-25",
+  "end_date": "2027-07-24",
   "extra": {
-   "date_inferred_from_weekday": true,
-   "date_uncertain": "'Jul 25' on 'Saturday' matches no upcoming year"
+   "date_fixed_by_config": "'Jul 25' on 'Saturday' as printed; date set in config/sources.yml",
+   "date_inferred_from_weekday": true
   },
   "host": null,
   "name": "Tessie Burke Reel Feis",
@@ -232,10 +232,10 @@
    "quickfeis": "https://www.quickfeis.com/"
   },
   "source": "quickfeis",
-  "source_id": "tessie-burke-reel-feis-2027-07-25",
+  "source_id": "tessie-burke-reel-feis-2027-07-24",
   "source_url": "https://www.quickfeis.com/",
   "sources": [],
-  "start_date": "2027-07-25",
+  "start_date": "2027-07-24",
   "state": null,
   "venue": null,
   "website": null
