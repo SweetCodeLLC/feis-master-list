@@ -238,3 +238,14 @@ def test_city_trailing_comma_is_dropped():
     assert v["city"] == "Valparaiso"
     assert v["address"] == "215 E Division Rd"
     assert v["state"] == "IN"
+
+
+def test_date_fix_applies_only_to_the_exact_misprinted_listing():
+    recs, warns = parse_home(HTML, TODAY, {"Tessie Burke Reel Feis|Jul 25|Saturday": "2027-07-24"})
+    f = by_name(recs)["Tessie Burke Reel Feis"]
+    assert f.start_date == f.end_date == "2027-07-24"
+    assert "date_uncertain" not in f.extra and "date_fixed_by_config" in f.extra
+    assert not any("Tessie Burke Reel" in w for w in warns)
+    # a page that prints something different (corrected, or changed again) is not touched
+    recs, _ = parse_home(HTML, TODAY, {"Tessie Burke Reel Feis|Jul 25|Sunday": "2027-07-24"})
+    assert by_name(recs)["Tessie Burke Reel Feis"].start_date == "2027-07-25"

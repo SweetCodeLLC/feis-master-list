@@ -144,8 +144,13 @@ def registration_status(html: str) -> dict[tuple[str, str], str]:
     return out
 
 
-def parse_home(html: str, today: dt.date | None = None) -> tuple[list[Feis], list[str]]:
+def parse_home(html: str, today: dt.date | None = None,
+               date_fixes: dict | None = None) -> tuple[list[Feis], list[str]]:
+    """`date_fixes` maps "Name|Jul 25|Saturday" (name, date text and weekday exactly as QuickFeis prints
+    them) to a date for a listing whose date and weekday disagree. It applies only while the page still
+    prints that exact text, so it lapses by itself once QuickFeis corrects the listing."""
     today = today or dt.date.today()
+    date_fixes = date_fixes or {}
     lines = page_lines(html)
     warnings: list[str] = []
     found: dict[tuple[str, str], Feis] = {}
@@ -176,8 +181,14 @@ def parse_home(html: str, today: dt.date | None = None) -> tuple[list[Feis], lis
                 warnings.append(f"future list: could not read '{lines[i-3]} / {datetxt} / {wk}'")
                 continue
             s, e, uncertain = res
+            fix = date_fixes.get(f"{name}|{datetxt}|{wk}") if uncertain else None
+            if fix:
+                s = e = dt.date.fromisoformat(str(fix))
+                uncertain = False
             f = Feis(name=name, start_date=s.isoformat(), end_date=e.isoformat(), source="quickfeis",
                      source_url=HOME, extra={"date_inferred_from_weekday": True})
+            if fix:
+                f.extra["date_fixed_by_config"] = f"'{datetxt}' on '{wk}' as printed; date set in config/sources.yml"
             if uncertain:
                 f.extra["date_uncertain"] = f"'{datetxt}' on '{wk}' matches no upcoming year"
                 warnings.append(f"{name}: {f.extra['date_uncertain']}")
@@ -230,7 +241,7 @@ class QuickFeisAdapter(Adapter):
         page = client.get(self.cfg.get("url", HOME))
         if page.status != 200:
             raise RuntimeError(f"quickfeis: HTTP {page.status}")
-        recs, warns = parse_home(page.text)
+        recs, warns = parse_home(page.text, date_fixes=self.cfg.get("date_fixes"))
         self.warnings.extend(warns[:10])
         if not recs:
             raise RuntimeError("quickfeis: parsed 0 events (page layout changed?)")

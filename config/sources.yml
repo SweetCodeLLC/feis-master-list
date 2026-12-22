@@ -48,6 +48,10 @@ sources:
     adapter: quickfeis
     enabled: true               # home page only; Terms of Use page was blank when reviewed
     priority: 6                 # (2026-11-08). Re-check periodically. robots.txt is still honored.
+    # A listing whose date and weekday disagree gets the date below, but only while QuickFeis still prints
+    # exactly this name/date/weekday; once they correct it the entry does nothing and can be deleted.
+    date_fixes:
+      "Tessie Burke Reel Feis|Jul 25|Saturday": 2027-07-24   # Jul 25 2027 is a Sunday (the Jig Feis); inferred Sat Jul 24
 
   ifeis:
     adapter: ifeis              # ifeis.net; list is JavaScript-rendered
