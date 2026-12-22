@@ -173,7 +173,10 @@ def parse_eastern_canada(lines: list[str], source: str) -> list[Feis]:
 SO_DATE = re.compile(r"^(\d{2})/(\d{2})$")
 
 
-def parse_southern(lines: list[str], source: str) -> tuple[list[Feis], list[str]]:
+def parse_southern(lines: list[str], source: str, date_fixes: dict | None = None) -> tuple[list[Feis], list[str]]:
+    """`date_fixes` maps "Name|02/29" (name and date exactly as the page prints them) to a date for an entry
+    whose printed date is not a real day. It applies only while the page still prints that text."""
+    date_fixes = date_fixes or {}
     year = next((int(m[1]) for ln in lines[:5] if (m := re.search(r"FEIS CALENDAR (\d{4})", ln))), None)
     if not year:
         return [], ["southern: year heading not found"]
@@ -189,8 +192,12 @@ def parse_southern(lines: list[str], source: str) -> tuple[list[Feis], list[str]
         try:
             d = dt.date(year, int(m[1]), int(m[2]))
         except ValueError:
-            warns.append(f"southern: invalid date {lines[i]!r} for {name!r}")
-            d = None
+            fix = date_fixes.get(f"{name}|{lines[i]}")
+            if fix:
+                d = dt.date.fromisoformat(str(fix))
+            else:
+                warns.append(f"southern: invalid date {lines[i]!r} for {name!r}")
+                d = None
         host = block[block.index("Host:") + 1] if "Host:" in block and block.index("Host:") + 1 < len(block) \
             and not block[block.index("Host:") + 1].endswith(":") else None
         if host and re.match(r"^[^,]+,\s*[A-Z]{2}$", host):
@@ -237,6 +244,6 @@ class EasternCanadaAdapter(_PageAdapter):
 
 class SouthernAdapter(_PageAdapter):
     def fetch(self, client, previous):
-        recs, w = parse_southern(self._lines(client), self.name)
+        recs, w = parse_southern(self._lines(client), self.name, self.cfg.get("date_fixes"))
         self.warnings += w
         return recs

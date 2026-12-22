@@ -171,3 +171,10 @@ def test_helpers():
     assert parse_span("March 14 & 15, 2026") == (dt.date(2026, 3, 14), dt.date(2026, 3, 15))
     assert page_lines("<p>A​ B</p><script>x</script><p> </p>") == ["A B"]
     assert parse_location("To be determined") == {}
+
+
+def test_southern_date_fix_only_for_the_exact_misprint():
+    r, w = parse_southern(SO, "so", {"Cowtown Feis|02/29": "2026-02-28"})
+    assert r[2].start_date == "2026-02-28" and not w
+    r, w = parse_southern(SO, "so", {"Cowtown Feis|03/01": "2026-02-28"})
+    assert r[2].start_date is None and "02/29" in w[0]
