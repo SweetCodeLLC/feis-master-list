@@ -1,27 +1,27 @@
 [
  {
   "address": null,
-  "city": "Milwaukee",
+  "city": "San Francisco",
   "country": "US",
-  "end_date": "2026-12-12",
+  "end_date": "2027-01-17",
   "extra": {
-   "registration_status": "Registration is CLOSED"
+   "registration_status": "Registration is Open"
   },
-  "host": "American Company of Irish Dance / Marquette",
-  "name": "AMCO Marquette Grade Exams",
+  "host": "Kennelly School of Irish Dance",
+  "name": "John & Maureen Kennelly Memorial Feis",
   "platform_ids": {},
   "region": null,
   "registration_links": {
    "feisworx": "https://www.feisworx.com/feisinfo.php"
   },
   "source": "feisworx",
-  "source_id": "2430",
+  "source_id": "2433",
   "source_url": "https://www.feisworx.com/feisinfo.php",
   "sources": [],
-  "start_date": "2026-12-12",
-  "state": "WI",
+  "start_date": "2027-01-16",
+  "state": "CA",
   "venue": null,
-  "website": null
+  "website": "http://www.kennellyschool.com"
  },
  {
   "address": null,
@@ -217,6 +217,30 @@
  },
  {
   "address": null,
+  "city": "Albuquerque",
+  "country": "US",
+  "end_date": "2027-02-13",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "McTeggart Irish Dancers",
+  "name": "New Mexico State Championships",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2443",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-13",
+  "state": "NM",
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
   "city": "San Diego",
   "country": "US",
   "end_date": "2027-02-13",
@@ -265,6 +289,30 @@
  },
  {
   "address": null,
+  "city": "Albuquerque",
+  "country": "US",
+  "end_date": "2027-02-14",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "McTeggart Irish Dancers",
+  "name": "Feis on The Rio Grande",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2444",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-14",
+  "state": "NM",
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
   "city": "St. Louis",
   "country": "US",
   "end_date": "2027-02-14",
@@ -286,5 +334,77 @@
   "state": "MO",
   "venue": null,
   "website": null
+ },
+ {
+  "address": null,
+  "city": "Oregon City",
+  "country": "US",
+  "end_date": "2027-02-20",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "Lauren Mueller",
+  "name": "An Daire Grade Exams",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2445",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-20",
+  "state": "OR",
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": "Lake Geneva",
+  "country": "US",
+  "end_date": "2027-02-26",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "Lavin-Cassidy School",
+  "name": "Lavin Cassidy Feis (Friday)",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2440",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-26",
+  "state": "WI",
+  "venue": null,
+  "website": "http://www.lavincassidy.com/"
+ },
+ {
+  "address": null,
+  "city": "Lake Geneva",
+  "country": "US",
+  "end_date": "2027-02-27",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "Lavin-Cassidy School",
+  "name": "Lavin Cassidy Feis (Saturday)",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2442",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-27",
+  "state": "WI",
+  "venue": null,
+  "website": "http://www.lavincassidy.com/"
  }
 ]

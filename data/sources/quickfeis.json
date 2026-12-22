@@ -244,6 +244,54 @@
   "address": null,
   "city": null,
   "country": null,
+  "end_date": "2027-09-18",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Pittsburgh Fall Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "pittsburgh-fall-feis-2027-09-18",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-09-18",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-09-19",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Pittsburgh Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "pittsburgh-feis-2027-09-19",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-09-19",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
   "end_date": "2027-11-06",
   "extra": {
    "date_inferred_from_weekday": true
@@ -270,8 +318,8 @@
   "country": "US",
   "end_date": "2026-12-26",
   "extra": {
-   "registration_closes": "2026-12-14",
-   "registration_status": "Registration is open"
+   "registration_closes": "2026-12-18",
+   "registration_status": "Registration is closed"
   },
   "host": null,
   "name": "Pittsburgh Winter Feis",
@@ -295,8 +343,8 @@
   "country": "US",
   "end_date": "2026-12-27",
   "extra": {
-   "registration_closes": "2026-12-14",
-   "registration_status": "Registration is open"
+   "registration_closes": "2026-12-18",
+   "registration_status": "Registration is closed"
   },
   "host": null,
   "name": "Pittsburgh Snow Feis",

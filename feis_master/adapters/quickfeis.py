@@ -31,6 +31,9 @@ SHORT = re.compile(r"^([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?$"
 WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 FULL_WEEKDAYS = {"monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"}
 COUNTRY = {"United States": "US", "Canada": "CA", "Mexico": "MX"}
+# The registration deadline that follows a panel's feis dates: "ONLINE REGISTRATION CLOSES" until Dec 2026,
+# "REGISTRATION CLOSES:" since. Its date is not a feis day.
+CLOSES = re.compile(r"^(?:ONLINE )?REGISTRATION CLOSES:?$", re.I)
 EMOJI = re.compile("[←-⯿\U0001F000-\U0001FAFF️]")   # arrows..dingbats..stars, plus emoji
 
 
@@ -203,7 +206,7 @@ def parse_home(html: str, today: dt.date | None = None,
         m = REGION.match(lines[i])
         dates = []
         for ln in block:
-            if ln.startswith("ONLINE REGISTRATION CLOSES"):
+            if CLOSES.match(ln) or ln.upper().startswith("ONLINE REGISTRATION CLOSES"):
                 break
             d = _dmy(ln)
             if d:
@@ -218,9 +221,9 @@ def parse_home(html: str, today: dt.date | None = None,
             state=state, country=country or COUNTRY[m["country"]], region=m["region"],
             source="quickfeis", source_url=HOME,
         )
-        for label, key in (("ONLINE REGISTRATION CLOSES:", "registration_closes"), ("Opens", "registration_opens")):
+        for label, key in ((CLOSES, "registration_closes"), (re.compile(r"^Opens$"), "registration_opens")):
             for j, ln in enumerate(block[:-1]):
-                if ln == label and _dmy(block[j + 1]):
+                if label.match(ln) and _dmy(block[j + 1]):
                     f.extra[key] = _dmy(block[j + 1]).isoformat()
                     break
         f.registration_links["quickfeis"] = HOME

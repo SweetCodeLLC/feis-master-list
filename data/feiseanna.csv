@@ -1,7 +1,7 @@
 name,start_date,end_date,venue,address,city,state,country,region,host,website,registration_links,platform_ids,sources
-AMCO Marquette Grade Exams,2026-12-12,2026-12-12,Marquette University,1250 W Wisconsin Ave,Milwaukee,WI,US,Mid America,American Company of Irish Dance / Marquette,https://sites.google.com/view/marquette-clrgexams,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2430,feisworx; idtana
 Pittsburgh Winter Feis,2026-12-26,2026-12-26,Hyatt Regency,1111 Airport Boulevard,Coraopolis,PA,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Pittsburgh Snow Feis,2026-12-27,2026-12-27,Hyatt Regency,1111 Airport Boulevard,Coraopolis,PA,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+John & Maureen Kennelly Memorial Feis,2027-01-16,2027-01-17,,,San Francisco,CA,US,,Kennelly School of Irish Dance,http://www.kennellyschool.com,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2433,feisworx
 Portland New Year Feis,2027-01-16,2027-01-16,Sherton Portland Airport Hotel,8235 NE Airport Way,Portland,OR,US,Western US,An Daire,https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/portland-new-years-feis,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2431,feisworx; idtana
 Wisconsin Winter Feis,2027-01-16,2027-01-16,The Baird Center,400 W Wisconsin Ave,Milwaukee,WI,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Northwest Winterfeis,2027-01-17,2027-01-17,Sheraton Portland Airport Hotel,8235 NE Airport Way,Portland,OR,US,Western US,An Daire,https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/northwest-winterfeis,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2432,feisworx; idtana
@@ -19,12 +19,16 @@ North Coast Feis Grade Exams,2027-02-07,2027-02-07,Hotel Cleveland,24 Public Squ
 The City of Oaks Feis,2027-02-07,2027-02-07,Sheraton Imperial Hotel Raleigh–Durham,4700 Emperor Blvd,Durham,NC,US,Southern,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 St Louis Irish Arts Feis,2027-02-12,2027-02-13,,,St. Louis,MO,US,,St. Louis Irish Arts,http://www.slia.org,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2438,feisworx
 For The Love of Ireland Feis,2027-02-13,2027-02-13,Porter County Expo Center,215 E Division Rd,Valparaiso,IN,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
-New Mexico State Championships & Feis on the Rio Grande,2027-02-13,2027-02-14,Sid Cutter Pilot’s Pavilion at Balloon Fiesta Park,4900 Balloon Fiesta Pkwy NE,Albuquerque,NM,US,Western US,McTeggart Irish Dancers New Mexico,https://irishdancenewmexico.com/,feisworx=https://feisworx.com/,,idtana
+New Mexico State Championships,2027-02-13,2027-02-13,,,Albuquerque,NM,US,,McTeggart Irish Dancers,,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2443,feisworx
 San Diego Winter Feis,2027-02-13,2027-02-13,"DoubleTree by Hilton San Diego, CA",7450 Hazard Center Drive,San Diego,CA,US,Western US,Clan Rince School of Irish Dance,,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2434,feisworx; idtana
 Van Eire Feis,2027-02-13,2027-02-14,Richmond Olympic Oval,,,,CA,Western Canada,Van Eire Traditional Dance Association,,ifeis=https://Ifeis.net,,western_canada
 Black and White Feis,2027-02-14,2027-02-14,Porter County Expo Center,215 E Division Rd,Valparaiso,IN,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Clan Rince Feis,2027-02-14,2027-02-14,DoubleTree by Hilton San Diego,7450 Hazard Center Drive,San Diego,CA,US,Western US,Clan Rince School of Irish Dance,,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2435,feisworx; idtana
+Feis on The Rio Grande,2027-02-14,2027-02-14,Sid Cutter Pilot’s Pavilion at Balloon Fiesta Park,4900 Balloon Fiesta Pkwy NE,Albuquerque,NM,US,Western US,McTeggart Irish Dancers,https://irishdancenewmexico.com/,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2444,feisworx; idtana
 St Louis Winter Feis,2027-02-14,2027-02-14,,,St. Louis,MO,US,,St. Louis Feis,,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2439,feisworx
+An Daire Grade Exams,2027-02-20,2027-02-20,,,Oregon City,OR,US,,Lauren Mueller,,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2445,feisworx
+Lavin Cassidy Feis (Friday),2027-02-26,2027-02-26,,,Lake Geneva,WI,US,,Lavin-Cassidy School,http://www.lavincassidy.com/,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2440,feisworx
+Lavin Cassidy Feis (Saturday),2027-02-27,2027-02-27,,,Lake Geneva,WI,US,,Lavin-Cassidy School,http://www.lavincassidy.com/,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2442,feisworx
 Maple City Winter Feis,2027-02-27,2027-02-27,,,,,CA,Eastern Canada,,,,,eastern_canada
 Cornell Winter Championships & Grades Feis,2027-02-28,2027-02-28,,,,,CA,Eastern Canada,,,,,eastern_canada
 Diamond Championships & Grades Feis,2027-03-06,2027-03-07,,,,,CA,Eastern Canada,,,,,eastern_canada
@@ -37,7 +41,7 @@ Alaska State Feis,2027-04-17,2027-04-17,North Star Elementary School,605 W Firew
 ACIDC Grade Exams P-10 & ADD,2027-04-23,2027-04-23,Halifax,Unit 4 – 325 Rocky Lake Drive,Bedford,NS,CA,Eastern Canada,Rising Tide Irish Dance Academy,https://risingtideacademy.ca/acidc/,other=https://risingtideacademy.ca/acidc/,,idtana
 Atlantic Canadian Irish Dance Championships,2027-04-24,2027-04-25,Halifax,1181 Hollis St,Halifax,NS,CA,Eastern Canada,Rising Tide Irish Dance Academy,https://risingtideacademy.ca/acidc/,ifeis=https://www.ifeis.net/feiseanna,,idtana
 Mattierin Spring Feis in the West,2027-04-24,2027-04-25,Westin Hotel Downtown Edmonton,,,,CA,Western Canada,,https://www.mattierin.ca/feisinthewest,,,western_canada
-The Isles of Shoals Feis,2027-04-24,2027-04-24,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.org,planxti=https://events.planxti.com,,idtana
+The Isles of Shoals Feis,2027-04-24,2027-04-24,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.com,planxti=https://events.planxti.com,,idtana
 The Great Bay Feis,2027-04-25,2027-04-25,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.com,planxti=https://events.planxti.com,,idtana
 Brady Academy Spring Feis,2027-05-21,2027-05-23,Double Tree Hilton West,,,,CA,Western Canada,,,feisworx=https://www.feisworx.com/,,western_canada
 West Coast Championships & Penk O’Donnell Spring Feis,2027-05-22,2027-05-23,Port Moody Secondary School,,,,CA,Western Canada,,https://www.penkodonnell.ca/feiseanna,ifeis=https://www.ifeis.net,,western_canada
@@ -55,9 +59,13 @@ Tessie Burke Reel Feis,2027-07-25,2027-07-25,,,,,,,,,quickfeis=https://www.quick
 Maple City Summer Feis,2027-08-28,2027-08-28,,,,,CA,Eastern Canada,,,,,eastern_canada
 Cornell Summer Championships & Grades Feis,2027-08-29,2027-08-29,,,,,CA,Eastern Canada,,,,,eastern_canada
 Fiddlehead Feis,2027-09-04,2027-09-05,,,,,CA,Eastern Canada,,,,,eastern_canada
+Pittsburgh Fall Feis,2027-09-18,2027-09-18,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Pittsburgh Feis,2027-09-19,2027-09-19,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Phantom Feis - Eastern Canada's Halloween Feis,2027-10-08,2027-10-09,,,,,CA,Eastern Canada,,,,,eastern_canada
 Feili an Chladaigh,2027-10-23,2027-10-24,The Pipe Shop at the Shipyards,,,,CA,Western Canada,O’Connor School of Irish Dance and Rince Na Gael Celtic Heritage Society BC,,,,western_canada
 Michael Berry Feis,2027-11-06,2027-11-06,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 "ECRO Mini Feis, Montreal QC",2027-11-27,2027-11-28,,,,,CA,Eastern Canada,,,,,eastern_canada
 Van Eire Feis,2028-02-19,2028-02-20,Richmond Olympic Oval,,,,CA,Western Canada,Van Eire Traditional Dance Association,,ifeis=https://Ifeis.net,,western_canada
 Mattierin Spring Feis in the West,2028-03-25,2028-03-26,Westin Hotel Downtown Edmonton,,,,CA,Western Canada,,https://www.mattierin.ca/feisinthewest,,,western_canada
+Sea to Sky Open,2028-05-06,2028-05-06,Sheraton Vancouver Guildford Hotel,,,,CA,Western Canada,,https://www.steelschoolofirishdance.com/,ifeis=https://www.ifeis.net,,western_canada
+Mad Hatter Championships,2028-05-07,2028-05-07,Sheraton Vancouver Guildford Hotel,,,,CA,Western Canada,,https://www.steelschoolofirishdance.com/,ifeis=https://www.ifeis.net,,western_canada
