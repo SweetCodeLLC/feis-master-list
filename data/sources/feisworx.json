@@ -406,5 +406,29 @@
   "state": "WI",
   "venue": null,
   "website": "http://www.lavincassidy.com/"
+ },
+ {
+  "address": null,
+  "city": "Dallas",
+  "country": "US",
+  "end_date": "2027-02-28",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "McTeggart Irish Dancers of North Texas",
+  "name": "Cowtown Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2447",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-28",
+  "state": "TX",
+  "venue": null,
+  "website": "http://www.danceirish.org"
  }
 ]

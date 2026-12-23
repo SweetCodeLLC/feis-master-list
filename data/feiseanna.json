@@ -986,21 +986,29 @@
   },
   {
    "address": null,
-   "city": "Coppell",
+   "city": "Dallas",
    "country": "US",
    "end_date": "2027-02-28",
-   "extra": {},
-   "host": "McTeggart School",
+   "extra": {
+    "registration_status": "Registration is Open"
+   },
+   "host": "McTeggart Irish Dancers of North Texas",
    "name": "Cowtown Feis",
-   "platform_ids": {},
+   "platform_ids": {
+    "feisworx": "2447"
+   },
    "region": "Southern",
    "registration_links": {
-    "feisworx": "http://www.feisworx.com"
+    "feisworx": "https://www.feisworx.com/feisinfo.php"
    },
-   "source": "southern",
-   "source_id": "cowtown-feis-2027-02-28",
-   "source_url": null,
+   "source": "feisworx",
+   "source_id": "2447",
+   "source_url": "https://www.feisworx.com/feisinfo.php",
    "sources": [
+    {
+     "source": "feisworx",
+     "url": "https://www.feisworx.com/feisinfo.php"
+    },
     {
      "source": "southern",
      "url": null
@@ -1009,7 +1017,7 @@
    "start_date": "2027-02-28",
    "state": "TX",
    "venue": null,
-   "website": null
+   "website": "http://www.danceirish.org"
   },
   {
    "address": null,
