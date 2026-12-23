@@ -187,7 +187,7 @@ class IdtanaAdapter(Adapter):
                     continue
                 if loc.endswith(".xml"):
                     queue.append(loc)
-                elif "/events/" in loc:      # lastmod: when the page was last edited (see _reused)
+                elif "/events/" in loc and "/category/" not in loc:   # category listings are not events; lastmod: see _reused
                     items.append({"id": loc.rstrip("/").rsplit("/", 1)[-1], "link": loc, "title": None, "modified": mod})
         return items
 

@@ -290,3 +290,23 @@ def test_merge_keeps_a_mini_feis_apart_from_the_oireachtas_around_it():
     o = Feis(name="2026 Southern Region Oireachtas", start_date="2026-12-04", end_date="2026-12-06", city="Dallas", state="TX", source="quickfeis")
     m = Feis(name="IDTANA Southern Region Mini Feis", start_date="2026-12-06", city="Dallas", state="TX", source="quickfeis")
     assert len(merge([(6, o), (6, m)])) == 2
+
+
+def test_idtana_sitemap_skips_category_listing_pages():
+    from types import SimpleNamespace
+
+    from feis_master.adapters.idtana import IdtanaAdapter
+
+    xml = ("<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>"
+           "<url><loc>https://idtana.org/category/public/events/</loc></url>"
+           "<url><loc>https://idtana.org/events/real-feis/</loc></url></urlset>")
+
+    class C:
+        def sitemaps(self, base):
+            return [f"{base}/sitemap.xml"]
+
+        def get(self, url):
+            return SimpleNamespace(status=200, text=xml)
+
+    items = IdtanaAdapter("idtana", 10, {})._enumerate_sitemap(C())
+    assert [i["id"] for i in items] == ["real-feis"]
