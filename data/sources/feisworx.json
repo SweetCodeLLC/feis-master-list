@@ -411,6 +411,30 @@
   "address": null,
   "city": "Dallas",
   "country": "US",
+  "end_date": "2027-02-27",
+  "extra": {
+   "registration_status": "Registration is Open"
+  },
+  "host": "McTeggart Irish Dancers of North Texas",
+  "name": "Texas State Championships & Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "feisworx": "https://www.feisworx.com/feisinfo.php"
+  },
+  "source": "feisworx",
+  "source_id": "2446",
+  "source_url": "https://www.feisworx.com/feisinfo.php",
+  "sources": [],
+  "start_date": "2027-02-27",
+  "state": "TX",
+  "venue": null,
+  "website": "http://www.danceirish.org"
+ },
+ {
+  "address": null,
+  "city": "Dallas",
+  "country": "US",
   "end_date": "2027-02-28",
   "extra": {
    "registration_status": "Registration is Open"
