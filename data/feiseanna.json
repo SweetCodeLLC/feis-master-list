@@ -7,12 +7,16 @@
    "country": "US",
    "end_date": "2026-12-26",
    "extra": {
-    "registration_closes": "2026-12-18",
-    "registration_status": "Registration is closed"
+    "id_match": {
+     "quickfeis": "name+year"
+    },
+    "registration_closes": "2026-12-18"
    },
    "host": null,
    "name": "Pittsburgh Winter Feis",
-   "platform_ids": {},
+   "platform_ids": {
+    "quickfeis": "1798"
+   },
    "region": "Mid America",
    "registration_links": {
     "quickfeis": "https://www.quickfeis.com/"
