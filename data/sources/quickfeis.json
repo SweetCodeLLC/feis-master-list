@@ -316,34 +316,9 @@
   "address": "1111 Airport Boulevard",
   "city": "Coraopolis",
   "country": "US",
-  "end_date": "2026-12-26",
-  "extra": {
-   "registration_closes": "2026-12-18"
-  },
-  "host": null,
-  "name": "Pittsburgh Winter Feis",
-  "platform_ids": {},
-  "region": "Mid America",
-  "registration_links": {
-   "quickfeis": "https://www.quickfeis.com/"
-  },
-  "source": "quickfeis",
-  "source_id": "pittsburgh-winter-feis-2026-12-26",
-  "source_url": "https://www.quickfeis.com/",
-  "sources": [],
-  "start_date": "2026-12-26",
-  "state": "PA",
-  "venue": "Hyatt Regency",
-  "website": null
- },
- {
-  "address": "1111 Airport Boulevard",
-  "city": "Coraopolis",
-  "country": "US",
   "end_date": "2026-12-27",
   "extra": {
-   "registration_closes": "2026-12-18",
-   "registration_status": "Registration is closed"
+   "registration_closes": "2026-12-18"
   },
   "host": null,
   "name": "Pittsburgh Snow Feis",
