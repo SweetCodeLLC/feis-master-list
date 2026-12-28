@@ -1,19 +1,21 @@
 name,start_date,end_date,venue,address,city,state,country,region,host,website,registration_links,platform_ids,sources
-Pittsburgh Snow Feis,2026-12-27,2026-12-27,Hyatt Regency,1111 Airport Boulevard,Coraopolis,PA,US,Mid America,,,quickfeis=https://www.quickfeis.com/,quickfeis=1799,quickfeis
 John & Maureen Kennelly Memorial Feis,2027-01-16,2027-01-17,,,San Francisco,CA,US,,Kennelly School of Irish Dance,http://www.kennellyschool.com,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2433,feisworx
 Portland New Year Feis,2027-01-16,2027-01-16,Sherton Portland Airport Hotel,8235 NE Airport Way,Portland,OR,US,Western US,An Daire,https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/portland-new-years-feis,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2431,feisworx; idtana
 Wisconsin Winter Feis,2027-01-16,2027-01-16,The Baird Center,400 W Wisconsin Ave,Milwaukee,WI,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Northwest Winterfeis,2027-01-17,2027-01-17,Sheraton Portland Airport Hotel,8235 NE Airport Way,Portland,OR,US,Western US,An Daire,https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/northwest-winterfeis,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2432,feisworx; idtana
 St. Brigid's Feis,2027-01-17,2027-01-17,The Baird Center,400 W Wisconsin Ave,Milwaukee,WI,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Avalon Winterfeis,2027-01-18,2027-01-18,The Avalon Ballroom,6185 Arapahoe Rd,Boulder,CO,US,Western US,"McTeggart, CO",http://cofeis.org,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2437,feisworx; idtana
+Fairfield County Championships,2027-01-23,2027-01-23,Saxe Middle School,South Avenue,New Canaan,CT,US,New England,Harney Pender Keady,https://www.penderkeady.com/,,,new_england
 Feis On The Gulf,2027-01-23,2027-01-23,,,St. Petersburg,FL,US,,Scariff Locklier Leonelli School of Irish Dancing,http://www.scariffschool.com,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2428,feisworx
 Florida State Championships,2027-01-24,2027-01-24,,,St. Petersburg,FL,US,,Scariff School of Irish Dance,http://www.scariffschool.com,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2429,feisworx
 Queen City Mini Feis,2027-01-30,2027-01-30,Irish Heritage Center of Cincinnati,3905 Eastern Avenue,Cincinnati,OH,US,Mid America,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Western Canadian Open - Home of the Alberta Belt,2027-01-30,2027-01-31,Viking Rentals Centre (formerly Foothills Centennial Centre),,,,CA,Western Canada,,https://www.westerncanadianopen.com,feisfwd=https://feisfwd.com,,western_canada
+Murray Academy Winter Feis,2027-02-06,2027-02-06,,100 Academic Way,Stratham,NH,US,New England,Murray Academy,https://www.cararince.com/,,,new_england
 Raleigh Feis,2027-02-06,2027-02-06,Sheraton Imperial Hotel Raleigh–Durham,4700 Emperor Blvd,Durham,NC,US,Southern,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Salish Sea Feis,2027-02-06,2027-02-06,Mary Winspear Centre,,,,CA,Western Canada,O’Brien School of Irish Dance and OSIDPA,https://obrienirishdance.com,ifeis=https://www.ifeis.net,,western_canada
 Shelley Wasatch Winter Feis,2027-02-06,2027-02-06,,,Draper,UT,US,,The Shelley School of Irish Dance,http://www.shelleyirishdance.com,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2436,feisworx
 The North Coast Feis,2027-02-06,2027-02-06,Hotel Cleveland,24 Public Square,Cleveland,OH,US,Mid America,North Coast Feis Committee,https://www.leneghanacademy.com/ncfgrade-exams.html,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2427,feisworx; idtana
+Murray Academy Feis,2027-02-07,2027-02-07,,100 Academic Way,Stratham,NH,US,New England,Murray Academy,https://www.cararince.com/,,,new_england
 North Coast Feis Grade Exams,2027-02-07,2027-02-07,Hotel Cleveland,24 Public Square,Cleveland,OH,US,Mid America,Leneghan Academy for North Coast Feis,https://www.signupgenius.com/go/10C0C49A9AF2DA7FE3-66117523-north,other=https://www.signupgenius.com/go/10C0C49A9AF2DA7FE3-66117523-north,,idtana
 The City of Oaks Feis,2027-02-07,2027-02-07,Sheraton Imperial Hotel Raleigh–Durham,4700 Emperor Blvd,Durham,NC,US,Southern,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 St Louis Irish Arts Feis,2027-02-12,2027-02-13,,,St. Louis,MO,US,,St. Louis Irish Arts,http://www.slia.org,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2438,feisworx
@@ -29,43 +31,69 @@ An Daire Grade Exams,2027-02-20,2027-02-20,,,Oregon City,OR,US,,Lauren Mueller,,
 Lavin Cassidy Feis (Friday),2027-02-26,2027-02-26,,,Lake Geneva,WI,US,,Lavin-Cassidy School,http://www.lavincassidy.com/,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2440,feisworx
 Lavin Cassidy Feis (Saturday),2027-02-27,2027-02-27,,,Lake Geneva,WI,US,,Lavin-Cassidy School,http://www.lavincassidy.com/,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2442,feisworx
 Maple City Winter Feis,2027-02-27,2027-02-27,,,,,CA,Eastern Canada,,,,,eastern_canada
+Newport Ocean State Feis,2027-02-27,2027-02-27,Newport Harbor Island Resort,Goat Island Road,Newport,RI,US,New England,Clann Lir Academy,https://clannliracademy.com/,,,new_england
 Texas State Championships & Feis,2027-02-27,2027-02-27,,,Dallas,TX,US,,McTeggart Irish Dancers of North Texas,http://www.danceirish.org,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2446,feisworx
 Cornell Winter Championships & Grades Feis,2027-02-28,2027-02-28,,,,,CA,Eastern Canada,,,,,eastern_canada
 Cowtown Feis,2027-02-28,2027-02-28,,,Dallas,TX,US,Southern,McTeggart Irish Dancers of North Texas,http://www.danceirish.org,feisworx=https://www.feisworx.com/feisinfo.php,feisworx=2447,feisworx; southern
+Ocean State Feis,2027-02-28,2027-02-28,Newport Harbor Island Resort,Goat Island Road,Newport,RI,US,New England,Clann Lir Academy,https://clannliracademy.com/,,,new_england
 Diamond Championships & Grades Feis,2027-03-06,2027-03-07,,,,,CA,Eastern Canada,,,,,eastern_canada
 Feis Solas Nua,2027-03-06,2027-03-07,Edmonton Convention Centre,,,,CA,Western Canada,RINCE Parents Association and Knock O’Hogan School of Irish Dance,,feisfwd=https://www.feisfwd.com,,western_canada
+Hansen Keohane Memorial Feis,2027-03-07,2027-03-07,Natick High School,West Street,Natick,MA,US,New England,Kylie and Michaela Maida,https://www.facebook.com/profile.php?id=100083347201874,,,new_england
 West Virginia Feis,2027-03-20,2027-03-20,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Bell Feis,2027-03-21,2027-03-21,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Richens Timm SATURDAY Feis,2027-04-03,2027-04-03,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Lenihan Feis,2027-04-04,2027-04-04,,490 Chapel St,Stratford,CT,US,New England,Lenihan School,https://lenihanirishdance.com/,,,new_england
 Richens Timm SUNDAY Feis,2027-04-04,2027-04-04,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Alaska State Feis,2027-04-17,2027-04-17,North Star Elementary School,605 W Fireweed Ln.,Anchorage,AK,US,Western US,Pacific Celtic Foundation,https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/alaska-state-feis,feisworx=https://www.feisworx.com/,,idtana
+Murphy Academy Feis (NEW 2027),2027-04-17,2027-04-17,,22 Providence Rd,Grafton,MA,US,New England,Murphy Academy,http://murphyacademy.com,,,new_england
 ACIDC Grade Exams P-10 & ADD,2027-04-23,2027-04-23,Halifax,Unit 4 – 325 Rocky Lake Drive,Bedford,NS,CA,Eastern Canada,Rising Tide Irish Dance Academy,https://risingtideacademy.ca/acidc/,other=https://risingtideacademy.ca/acidc/,,idtana
 Atlantic Canadian Irish Dance Championships,2027-04-24,2027-04-25,Halifax,1181 Hollis St,Halifax,NS,CA,Eastern Canada,Rising Tide Irish Dance Academy,https://risingtideacademy.ca/acidc/,ifeis=https://www.ifeis.net/feiseanna,,idtana
 Mattierin Spring Feis in the West,2027-04-24,2027-04-25,Westin Hotel Downtown Edmonton,,,,CA,Western Canada,,https://www.mattierin.ca/feisinthewest,,,western_canada
-The Isles of Shoals Feis,2027-04-24,2027-04-24,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.com,planxti=https://events.planxti.com,,idtana
-The Great Bay Feis,2027-04-25,2027-04-25,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.com,planxti=https://events.planxti.com,,idtana
+The Isles of Shoals Feis,2027-04-24,2027-04-24,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.com,planxti=https://events.planxti.com,,idtana; new_england
+The Great Bay Feis,2027-04-25,2027-04-25,Oyster River High School,55 Coe Dr,Durham,NH,US,New England,McDonough-Grimes Irish Dance,https://nhfeis.com,planxti=https://events.planxti.com,,idtana; new_england
+Waterville Valley Feis,2027-05-01,2027-05-01,Waterville Valley Ice Arena,25 Village Rd,Waterville Valley,NH,US,New England,Sullivan School & Woods School,https://www.facebook.com/watervillevalleyfeisanna,,,new_england
+White Mountain Feis,2027-05-02,2027-05-02,Waterville Valley Ice Arena,25 Village Road,Waterville Valley,NH,,New England,Sullivan School & Woods School,https://www.facebook.com/watervillevalleyfeisanna,,,new_england
 Brady Academy Spring Feis,2027-05-21,2027-05-23,Double Tree Hilton West,,,,CA,Western Canada,,,feisworx=https://www.feisworx.com/,,western_canada
 West Coast Championships & Penk O’Donnell Spring Feis,2027-05-22,2027-05-23,Port Moody Secondary School,,,,CA,Western Canada,,https://www.penkodonnell.ca/feiseanna,ifeis=https://www.ifeis.net,,western_canada
+Mulcahy Irish Arts Foundation Feis,2027-05-23,2027-05-23,,,,CT,US,New England,Mulcahy Irish Dance,http://mulcahyacademy.com,,,new_england
 Chicago Feis,2027-05-29,2027-05-30,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Murray Academy Feis,2027-05-29,2027-05-29,,100 Academic Way,Stratham,NH,US,New England,Murray Academy,https://www.cararince.com/,,,new_england
 Buffalo Feis,2027-06-05,2027-06-05,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Kinsella Feis,2027-06-05,2027-06-05,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Maureen Greene Memorial Feis,2027-06-05,2027-06-05,,40 St Theresa Ave,West Roxbury,MA,US,New England,Greene O'Leary School,http://www.greeneoleary.com,,,new_england
 Cream City Feis,2027-06-06,2027-06-06,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Hartford Feis,2027-06-06,2027-06-06,,132 Commerce St,Glastonbury,CT,US,New England,Irish American Home Society,https://irishamericanhome.com/,,,new_england
 Feis on the Flatlands,2027-06-12,2027-06-13,Saskatoon Inn & Conference Centre,,,,CA,Western Canada,,https://www.rivercityirishdance.com,feisfwd=https://feisfwd.com,,western_canada
+Irish Cultural Centre Championships,2027-06-12,2027-06-12,,200 New Boston Dr,Canton,MA,US,New England,Dunleavy Boyle School,http://www.southshoreirishdance.com,,,new_england
+Irish Heritage Feis,2027-06-13,2027-06-13,,200 New Boston Dr,Canton,MA,US,New England,O'Shea Chaplin School,https://www.oscirishdance.com/,,,new_england
 Sea to Sky Open,2027-06-19,2027-06-19,Sheraton Vancouver Guildford Hotel,,,,CA,Western Canada,,https://www.steelschoolofirishdance.com/,ifeis=https://www.ifeis.net,,western_canada
 Mad Hatter Championships,2027-06-20,2027-06-20,Sheraton Vancouver Guildford Hotel,,,,CA,Western Canada,,https://www.steelschoolofirishdance.com/,ifeis=https://www.ifeis.net,,western_canada
 Wild West Irish Dancing Championships,2027-06-25,2027-06-27,"Mount Royal University, Ross Glen Hall",,,,CA,Western Canada,TDL Irish Dance Society and Blakey O’Brien School of Irish Dance,,feisfwd=https://app.feisfwd.com/,,western_canada
 Doherty Petri San Diego Feis,2027-06-26,2027-06-27,MiraCosta Concert Hall,1 Barnard Dr Concert Hall,Oceanside,CA,US,Western US,Doherty Petri School of Irish Dance Saturday: Championships Sunday: Grades,http://www.sandiegoirishdance.com,feisworx=http://www.feisworx.com,,idtana
+Shamrock Feis,2027-06-26,2027-06-26,Joseph A DePaolo Middle School,Pleasant Street,Southington,CT,US,New England,Shamrock School,https://www.shamrockdancect.com/,,,new_england
+Maine State Feis,2027-07-24,2027-07-24,The Point,Clarks Pond Parkway,South Portland,ME,US,New England,Stillson School,https://www.stillsonirishdance.com/,,,new_england
 Tessie Burke Reel Feis,2027-07-24,2027-07-24,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
 Tessie Burke Jig Feis,2027-07-25,2027-07-25,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Lunasa Feis,2027-08-22,2027-08-22,Eastern States Exposition,,West Springfield,MA,US,New England,Cassin Academy & Black Rose Academy,http://www.irishcentrwne.org,,,new_england
 Maple City Summer Feis,2027-08-28,2027-08-28,,,,,CA,Eastern Canada,,,,,eastern_canada
 Cornell Summer Championships & Grades Feis,2027-08-29,2027-08-29,,,,,CA,Eastern Canada,,,,,eastern_canada
+Constitution State Feis,2027-09-04,2027-09-04,Quassy Amusement & Waterpark,Middlebury Road,Middlebury,CT,US,New England,Horgan Academy,https://www.facebook.com/horganacademy/,,,new_england
 Fiddlehead Feis,2027-09-04,2027-09-05,,,,,CA,Eastern Canada,,,,,eastern_canada
 Pittsburgh Fall Feis,2027-09-18,2027-09-18,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+New England Autumn Feis,2027-09-19,2027-09-19,,200 New Boston Dr,Canton,MA,US,New England,Dunleavy Boyle School,http://www.southshoreirishdance.com,,,new_england
 Pittsburgh Feis,2027-09-19,2027-09-19,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+The Boston Cup,2027-09-26,2027-09-26,Maria Chapman Middle School,105 Commercial St.,Weymouth,MA,,New England,Clann Lir Academy,https://sites.google.com/view/bostoncup/home?authuser=0,,,new_england
+CT Irish Dance Championships,2027-10-02,2027-10-02,,,,CT,US,New England,Gray School of Irish Dance,http://www.grayschool.com,,,new_england
+The New England Cup,2027-10-03,2027-10-03,,,,CT,US,New England,Gray School of Irish Dance,https://www.grayschool.com/,,,new_england
 Phantom Feis - Eastern Canada's Halloween Feis,2027-10-08,2027-10-09,,,,,CA,Eastern Canada,,,,,eastern_canada
+McInerney Feis,2027-10-10,2027-10-10,DCU Center,Foster Street,Worcester,MA,US,New England,McInerney School,https://www.mcinerneyirishdance.com/,,,new_england
+Step into Fall Feis,2027-10-17,2027-10-17,,75 Pleasant St,Methuen,MA,US,New England,O'Dwyer School,https://www.odwyeririshdance.com/,,,new_england
 Feili an Chladaigh,2027-10-23,2027-10-24,The Pipe Shop at the Shipyards,,,,CA,Western Canada,O’Connor School of Irish Dance and Rince Na Gael Celtic Heritage Society BC,,,,western_canada
+Harvest Time Feis,2027-10-24,2027-10-24,Burlington High School,Cambridge Street,Burlington,MA,US,New England,Heavey Quinn Irish Dance,http://www.heaveyquinn.com,,,new_england
 Michael Berry Feis,2027-11-06,2027-11-06,,,,,,,,,quickfeis=https://www.quickfeis.com/,,quickfeis
+Southern CT State Feis,2027-11-07,2027-11-07,,,Stratford,CT,US,New England,Lenihan School,https://lenihanirishdance.com/,,,new_england
 "ECRO Mini Feis, Montreal QC",2027-11-27,2027-11-28,,,,,CA,Eastern Canada,,,,,eastern_canada
+Realt na Nollag Feis (Christmas Star Feis),2027-12-05,2027-12-05,Whitman Hanson Regional High School,Franklin Street,Hanson,MA,US,New England,Haley School and Heavey Quinn School,http://www.heaveyquinn.com,,,new_england
 Van Eire Feis,2028-02-19,2028-02-20,Richmond Olympic Oval,,,,CA,Western Canada,Van Eire Traditional Dance Association,,ifeis=https://Ifeis.net,,western_canada
 Mattierin Spring Feis in the West,2028-03-25,2028-03-26,Westin Hotel Downtown Edmonton,,,,CA,Western Canada,,https://www.mattierin.ca/feisinthewest,,,western_canada
 Sea to Sky Open,2028-05-06,2028-05-06,Sheraton Vancouver Guildford Hotel,,,,CA,Western Canada,,https://www.steelschoolofirishdance.com/,ifeis=https://www.ifeis.net,,western_canada

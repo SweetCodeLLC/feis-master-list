@@ -1,40 +1,6 @@
 {
- "count": 71,
+ "count": 99,
  "feiseanna": [
-  {
-   "address": "1111 Airport Boulevard",
-   "city": "Coraopolis",
-   "country": "US",
-   "end_date": "2026-12-27",
-   "extra": {
-    "id_match": {
-     "quickfeis": "name+year"
-    },
-    "registration_closes": "2026-12-18"
-   },
-   "host": null,
-   "name": "Pittsburgh Snow Feis",
-   "platform_ids": {
-    "quickfeis": "1799"
-   },
-   "region": "Mid America",
-   "registration_links": {
-    "quickfeis": "https://www.quickfeis.com/"
-   },
-   "source": "quickfeis",
-   "source_id": "pittsburgh-snow-feis-2026-12-27",
-   "source_url": "https://www.quickfeis.com/",
-   "sources": [
-    {
-     "source": "quickfeis",
-     "url": "https://www.quickfeis.com/"
-    }
-   ],
-   "start_date": "2026-12-27",
-   "state": "PA",
-   "venue": "Hyatt Regency",
-   "website": null
-  },
   {
    "address": null,
    "city": "San Francisco",
@@ -232,6 +198,31 @@
    "website": "http://cofeis.org"
   },
   {
+   "address": "South Avenue",
+   "city": "New Canaan",
+   "country": "US",
+   "end_date": "2027-01-23",
+   "extra": {},
+   "host": "Harney Pender Keady",
+   "name": "Fairfield County Championships",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "fairfield-county-championships-2027-01-23",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-01-23",
+   "state": "CT",
+   "venue": "Saxe Middle School",
+   "website": "https://www.penderkeady.com/"
+  },
+  {
    "address": null,
    "city": "St. Petersburg",
    "country": "US",
@@ -349,6 +340,31 @@
    "state": null,
    "venue": "Viking Rentals Centre (formerly Foothills Centennial Centre)",
    "website": "https://www.westerncanadianopen.com"
+  },
+  {
+   "address": "100 Academic Way",
+   "city": "Stratham",
+   "country": "US",
+   "end_date": "2027-02-06",
+   "extra": {},
+   "host": "Murray Academy",
+   "name": "Murray Academy Winter Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "murray-academy-winter-feis-2027-02-06",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-02-06",
+   "state": "NH",
+   "venue": null,
+   "website": "https://www.cararince.com/"
   },
   {
    "address": "4700 Emperor Blvd",
@@ -472,6 +488,31 @@
    "state": "OH",
    "venue": "Hotel Cleveland",
    "website": "https://www.leneghanacademy.com/ncfgrade-exams.html"
+  },
+  {
+   "address": "100 Academic Way",
+   "city": "Stratham",
+   "country": "US",
+   "end_date": "2027-02-07",
+   "extra": {},
+   "host": "Murray Academy",
+   "name": "Murray Academy Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "murray-academy-feis-2027-02-07",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-02-07",
+   "state": "NH",
+   "venue": null,
+   "website": "https://www.cararince.com/"
   },
   {
    "address": "24 Public Square",
@@ -934,6 +975,31 @@
    "website": null
   },
   {
+   "address": "Goat Island Road",
+   "city": "Newport",
+   "country": "US",
+   "end_date": "2027-02-27",
+   "extra": {},
+   "host": "Clann Lir Academy",
+   "name": "Newport Ocean State Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "newport-ocean-state-feis-2027-02-27",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-02-27",
+   "state": "RI",
+   "venue": "Newport Harbor Island Resort",
+   "website": "https://clannliracademy.com/"
+  },
+  {
    "address": null,
    "city": "Dallas",
    "country": "US",
@@ -1025,6 +1091,31 @@
    "website": "http://www.danceirish.org"
   },
   {
+   "address": "Goat Island Road",
+   "city": "Newport",
+   "country": "US",
+   "end_date": "2027-02-28",
+   "extra": {},
+   "host": "Clann Lir Academy",
+   "name": "Ocean State Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "ocean-state-feis-2027-02-28",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-02-28",
+   "state": "RI",
+   "venue": "Newport Harbor Island Resort",
+   "website": "https://clannliracademy.com/"
+  },
+  {
    "address": null,
    "city": null,
    "country": "CA",
@@ -1075,6 +1166,31 @@
    "state": null,
    "venue": "Edmonton Convention Centre",
    "website": null
+  },
+  {
+   "address": "West Street",
+   "city": "Natick",
+   "country": "US",
+   "end_date": "2027-03-07",
+   "extra": {},
+   "host": "Kylie and Michaela Maida",
+   "name": "Hansen Keohane Memorial Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "hansen-keohane-memorial-feis-2027-03-07",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-03-07",
+   "state": "MA",
+   "venue": "Natick High School",
+   "website": "https://www.facebook.com/profile.php?id=100083347201874"
   },
   {
    "address": null,
@@ -1164,6 +1280,31 @@
    "website": null
   },
   {
+   "address": "490 Chapel St",
+   "city": "Stratford",
+   "country": "US",
+   "end_date": "2027-04-04",
+   "extra": {},
+   "host": "Lenihan School",
+   "name": "Lenihan Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "lenihan-feis-2027-04-04",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-04-04",
+   "state": "CT",
+   "venue": null,
+   "website": "https://lenihanirishdance.com/"
+  },
+  {
    "address": null,
    "city": null,
    "country": null,
@@ -1218,6 +1359,31 @@
    "state": "AK",
    "venue": "North Star Elementary School",
    "website": "https://sites.google.com/pacificcelticfoundation.org/feiseanna/home/alaska-state-feis"
+  },
+  {
+   "address": "22 Providence Rd",
+   "city": "Grafton",
+   "country": "US",
+   "end_date": "2027-04-17",
+   "extra": {},
+   "host": "Murphy Academy",
+   "name": "Murphy Academy Feis (NEW 2027)",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "murphy-academy-feis-new-2027-2027-04-17",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-04-17",
+   "state": "MA",
+   "venue": null,
+   "website": "http://murphyacademy.com"
   },
   {
    "address": "Unit 4 \u2013 325 Rocky Lake Drive",
@@ -1318,6 +1484,10 @@
     {
      "source": "idtana",
      "url": "https://idtana.org/events/the-isles-of-shoals-feis-3/"
+    },
+    {
+     "source": "new_england",
+     "url": null
     }
    ],
    "start_date": "2027-04-24",
@@ -1345,12 +1515,66 @@
     {
      "source": "idtana",
      "url": "https://idtana.org/events/the-great-bay-feis-3/"
+    },
+    {
+     "source": "new_england",
+     "url": null
     }
    ],
    "start_date": "2027-04-25",
    "state": "NH",
    "venue": "Oyster River High School",
    "website": "https://nhfeis.com"
+  },
+  {
+   "address": "25 Village Rd",
+   "city": "Waterville Valley",
+   "country": "US",
+   "end_date": "2027-05-01",
+   "extra": {},
+   "host": "Sullivan School & Woods School",
+   "name": "Waterville Valley Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "waterville-valley-feis-2027-05-01",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-05-01",
+   "state": "NH",
+   "venue": "Waterville Valley Ice Arena",
+   "website": "https://www.facebook.com/watervillevalleyfeisanna"
+  },
+  {
+   "address": "25 Village Road",
+   "city": "Waterville Valley",
+   "country": null,
+   "end_date": "2027-05-02",
+   "extra": {},
+   "host": "Sullivan School & Woods School",
+   "name": "White Mountain Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "white-mountain-feis-2027-05-02",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-05-02",
+   "state": "NH",
+   "venue": "Waterville Valley Ice Arena",
+   "website": "https://www.facebook.com/watervillevalleyfeisanna"
   },
   {
    "address": null,
@@ -1409,6 +1633,31 @@
   {
    "address": null,
    "city": null,
+   "country": "US",
+   "end_date": "2027-05-23",
+   "extra": {},
+   "host": "Mulcahy Irish Dance",
+   "name": "Mulcahy Irish Arts Foundation Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "mulcahy-irish-arts-foundation-feis-2027-05-23",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-05-23",
+   "state": "CT",
+   "venue": null,
+   "website": "http://mulcahyacademy.com"
+  },
+  {
+   "address": null,
+   "city": null,
    "country": null,
    "end_date": "2027-05-30",
    "extra": {
@@ -1434,6 +1683,31 @@
    "state": null,
    "venue": null,
    "website": null
+  },
+  {
+   "address": "100 Academic Way",
+   "city": "Stratham",
+   "country": "US",
+   "end_date": "2027-05-29",
+   "extra": {},
+   "host": "Murray Academy",
+   "name": "Murray Academy Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "murray-academy-feis-2027-05-29",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-05-29",
+   "state": "NH",
+   "venue": null,
+   "website": "https://www.cararince.com/"
   },
   {
    "address": null,
@@ -1494,6 +1768,31 @@
    "website": null
   },
   {
+   "address": "40 St Theresa Ave",
+   "city": "West Roxbury",
+   "country": "US",
+   "end_date": "2027-06-05",
+   "extra": {},
+   "host": "Greene O'Leary School",
+   "name": "Maureen Greene Memorial Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "maureen-greene-memorial-feis-2027-06-05",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-06-05",
+   "state": "MA",
+   "venue": null,
+   "website": "http://www.greeneoleary.com"
+  },
+  {
    "address": null,
    "city": null,
    "country": null,
@@ -1523,6 +1822,31 @@
    "website": null
   },
   {
+   "address": "132 Commerce St",
+   "city": "Glastonbury",
+   "country": "US",
+   "end_date": "2027-06-06",
+   "extra": {},
+   "host": "Irish American Home Society",
+   "name": "Hartford Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "hartford-feis-2027-06-06",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-06-06",
+   "state": "CT",
+   "venue": null,
+   "website": "https://irishamericanhome.com/"
+  },
+  {
    "address": null,
    "city": null,
    "country": "CA",
@@ -1548,6 +1872,56 @@
    "state": null,
    "venue": "Saskatoon Inn & Conference Centre",
    "website": "https://www.rivercityirishdance.com"
+  },
+  {
+   "address": "200 New Boston Dr",
+   "city": "Canton",
+   "country": "US",
+   "end_date": "2027-06-12",
+   "extra": {},
+   "host": "Dunleavy Boyle School",
+   "name": "Irish Cultural Centre Championships",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "irish-cultural-centre-championships-2027-06-12",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-06-12",
+   "state": "MA",
+   "venue": null,
+   "website": "http://www.southshoreirishdance.com"
+  },
+  {
+   "address": "200 New Boston Dr",
+   "city": "Canton",
+   "country": "US",
+   "end_date": "2027-06-13",
+   "extra": {},
+   "host": "O'Shea Chaplin School",
+   "name": "Irish Heritage Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "irish-heritage-feis-2027-06-13",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-06-13",
+   "state": "MA",
+   "venue": null,
+   "website": "https://www.oscirishdance.com/"
   },
   {
    "address": null,
@@ -1658,6 +2032,56 @@
    "website": "http://www.sandiegoirishdance.com"
   },
   {
+   "address": "Pleasant Street",
+   "city": "Southington",
+   "country": "US",
+   "end_date": "2027-06-26",
+   "extra": {},
+   "host": "Shamrock School",
+   "name": "Shamrock Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "shamrock-feis-2027-06-26",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-06-26",
+   "state": "CT",
+   "venue": "Joseph A DePaolo Middle School",
+   "website": "https://www.shamrockdancect.com/"
+  },
+  {
+   "address": "Clarks Pond Parkway",
+   "city": "South Portland",
+   "country": "US",
+   "end_date": "2027-07-24",
+   "extra": {},
+   "host": "Stillson School",
+   "name": "Maine State Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "maine-state-feis-2027-07-24",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-07-24",
+   "state": "ME",
+   "venue": "The Point",
+   "website": "https://www.stillsonirishdance.com/"
+  },
+  {
    "address": null,
    "city": null,
    "country": null,
@@ -1718,6 +2142,31 @@
   },
   {
    "address": null,
+   "city": "West Springfield",
+   "country": "US",
+   "end_date": "2027-08-22",
+   "extra": {},
+   "host": "Cassin Academy & Black Rose Academy",
+   "name": "Lunasa Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "lunasa-feis-2027-08-22",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-08-22",
+   "state": "MA",
+   "venue": "Eastern States Exposition",
+   "website": "http://www.irishcentrwne.org"
+  },
+  {
+   "address": null,
    "city": null,
    "country": "CA",
    "end_date": "2027-08-28",
@@ -1765,6 +2214,31 @@
    "state": null,
    "venue": null,
    "website": null
+  },
+  {
+   "address": "Middlebury Road",
+   "city": "Middlebury",
+   "country": "US",
+   "end_date": "2027-09-04",
+   "extra": {},
+   "host": "Horgan Academy",
+   "name": "Constitution State Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "constitution-state-feis-2027-09-04",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-09-04",
+   "state": "CT",
+   "venue": "Quassy Amusement & Waterpark",
+   "website": "https://www.facebook.com/horganacademy/"
   },
   {
    "address": null,
@@ -1821,6 +2295,31 @@
    "website": null
   },
   {
+   "address": "200 New Boston Dr",
+   "city": "Canton",
+   "country": "US",
+   "end_date": "2027-09-19",
+   "extra": {},
+   "host": "Dunleavy Boyle School",
+   "name": "New England Autumn Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "new-england-autumn-feis-2027-09-19",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-09-19",
+   "state": "MA",
+   "venue": null,
+   "website": "http://www.southshoreirishdance.com"
+  },
+  {
    "address": null,
    "city": null,
    "country": null,
@@ -1850,6 +2349,81 @@
    "website": null
   },
   {
+   "address": "105 Commercial St.",
+   "city": "Weymouth",
+   "country": null,
+   "end_date": "2027-09-26",
+   "extra": {},
+   "host": "Clann Lir Academy",
+   "name": "The Boston Cup",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "the-boston-cup-2027-09-26",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-09-26",
+   "state": "MA",
+   "venue": "Maria Chapman Middle School",
+   "website": "https://sites.google.com/view/bostoncup/home?authuser=0"
+  },
+  {
+   "address": null,
+   "city": null,
+   "country": "US",
+   "end_date": "2027-10-02",
+   "extra": {},
+   "host": "Gray School of Irish Dance",
+   "name": "CT Irish Dance Championships",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "ct-irish-dance-championships-2027-10-02",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-10-02",
+   "state": "CT",
+   "venue": null,
+   "website": "http://www.grayschool.com"
+  },
+  {
+   "address": null,
+   "city": null,
+   "country": "US",
+   "end_date": "2027-10-03",
+   "extra": {},
+   "host": "Gray School of Irish Dance",
+   "name": "The New England Cup",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "the-new-england-cup-2027-10-03",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-10-03",
+   "state": "CT",
+   "venue": null,
+   "website": "https://www.grayschool.com/"
+  },
+  {
    "address": null,
    "city": null,
    "country": "CA",
@@ -1875,6 +2449,56 @@
    "website": null
   },
   {
+   "address": "Foster Street",
+   "city": "Worcester",
+   "country": "US",
+   "end_date": "2027-10-10",
+   "extra": {},
+   "host": "McInerney School",
+   "name": "McInerney Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "mcinerney-feis-2027-10-10",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-10-10",
+   "state": "MA",
+   "venue": "DCU Center",
+   "website": "https://www.mcinerneyirishdance.com/"
+  },
+  {
+   "address": "75 Pleasant St",
+   "city": "Methuen",
+   "country": "US",
+   "end_date": "2027-10-17",
+   "extra": {},
+   "host": "O'Dwyer School",
+   "name": "Step into Fall Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "step-into-fall-feis-2027-10-17",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-10-17",
+   "state": "MA",
+   "venue": null,
+   "website": "https://www.odwyeririshdance.com/"
+  },
+  {
    "address": null,
    "city": null,
    "country": "CA",
@@ -1898,6 +2522,31 @@
    "state": null,
    "venue": "The Pipe Shop at the Shipyards",
    "website": null
+  },
+  {
+   "address": "Cambridge Street",
+   "city": "Burlington",
+   "country": "US",
+   "end_date": "2027-10-24",
+   "extra": {},
+   "host": "Heavey Quinn Irish Dance",
+   "name": "Harvest Time Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "harvest-time-feis-2027-10-24",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-10-24",
+   "state": "MA",
+   "venue": "Burlington High School",
+   "website": "http://www.heaveyquinn.com"
   },
   {
    "address": null,
@@ -1930,6 +2579,31 @@
   },
   {
    "address": null,
+   "city": "Stratford",
+   "country": "US",
+   "end_date": "2027-11-07",
+   "extra": {},
+   "host": "Lenihan School",
+   "name": "Southern CT State Feis",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "southern-ct-state-feis-2027-11-07",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-11-07",
+   "state": "CT",
+   "venue": null,
+   "website": "https://lenihanirishdance.com/"
+  },
+  {
+   "address": null,
    "city": null,
    "country": "CA",
    "end_date": "2027-11-28",
@@ -1952,6 +2626,31 @@
    "state": null,
    "venue": null,
    "website": null
+  },
+  {
+   "address": "Franklin Street",
+   "city": "Hanson",
+   "country": "US",
+   "end_date": "2027-12-05",
+   "extra": {},
+   "host": "Haley School and Heavey Quinn School",
+   "name": "Realt na Nollag Feis (Christmas Star Feis)",
+   "platform_ids": {},
+   "region": "New England",
+   "registration_links": {},
+   "source": "new_england",
+   "source_id": "realt-na-nollag-feis-christmas-star-feis-2027-12-05",
+   "source_url": null,
+   "sources": [
+    {
+     "source": "new_england",
+     "url": null
+    }
+   ],
+   "start_date": "2027-12-05",
+   "state": "MA",
+   "venue": "Whitman Hanson Regional High School",
+   "website": "http://www.heaveyquinn.com"
   },
   {
    "address": null,
