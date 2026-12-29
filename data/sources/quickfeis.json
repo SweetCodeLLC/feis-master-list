@@ -195,6 +195,54 @@
   "address": null,
   "city": null,
   "country": null,
+  "end_date": "2027-07-24",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "An Samhra Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "an-samhra-feis-2027-07-24",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-07-24",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
+  "end_date": "2027-07-25",
+  "extra": {
+   "date_inferred_from_weekday": true
+  },
+  "host": null,
+  "name": "Friendship Feis",
+  "platform_ids": {},
+  "region": null,
+  "registration_links": {
+   "quickfeis": "https://www.quickfeis.com/"
+  },
+  "source": "quickfeis",
+  "source_id": "friendship-feis-2027-07-25",
+  "source_url": "https://www.quickfeis.com/",
+  "sources": [],
+  "start_date": "2027-07-25",
+  "state": null,
+  "venue": null,
+  "website": null
+ },
+ {
+  "address": null,
+  "city": null,
+  "country": null,
   "end_date": "2027-07-25",
   "extra": {
    "date_inferred_from_weekday": true

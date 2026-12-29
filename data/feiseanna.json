@@ -1,5 +1,5 @@
 {
- "count": 99,
+ "count": 101,
  "feiseanna": [
   {
    "address": null,
@@ -1552,9 +1552,9 @@
    "website": "https://www.facebook.com/watervillevalleyfeisanna"
   },
   {
-   "address": "25 Village Road",
+   "address": "25 Village Rd",
    "city": "Waterville Valley",
-   "country": null,
+   "country": "US",
    "end_date": "2027-05-02",
    "extra": {},
    "host": "Sullivan School & Woods School",
@@ -1632,8 +1632,8 @@
   },
   {
    "address": null,
-   "city": null,
-   "country": "US",
+   "city": "USA - TBC",
+   "country": null,
    "end_date": "2027-05-23",
    "extra": {},
    "host": "Mulcahy Irish Dance",
@@ -1651,8 +1651,8 @@
     }
    ],
    "start_date": "2027-05-23",
-   "state": "CT",
-   "venue": null,
+   "state": null,
+   "venue": "Connecticut",
    "website": "http://mulcahyacademy.com"
   },
   {
@@ -2057,6 +2057,35 @@
    "website": "https://www.shamrockdancect.com/"
   },
   {
+   "address": null,
+   "city": null,
+   "country": null,
+   "end_date": "2027-07-24",
+   "extra": {
+    "date_inferred_from_weekday": true
+   },
+   "host": null,
+   "name": "An Samhra Feis",
+   "platform_ids": {},
+   "region": null,
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "an-samhra-feis-2027-07-24",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-07-24",
+   "state": null,
+   "venue": null,
+   "website": null
+  },
+  {
    "address": "Clarks Pond Parkway",
    "city": "South Portland",
    "country": "US",
@@ -2107,6 +2136,35 @@
     }
    ],
    "start_date": "2027-07-24",
+   "state": null,
+   "venue": null,
+   "website": null
+  },
+  {
+   "address": null,
+   "city": null,
+   "country": null,
+   "end_date": "2027-07-25",
+   "extra": {
+    "date_inferred_from_weekday": true
+   },
+   "host": null,
+   "name": "Friendship Feis",
+   "platform_ids": {},
+   "region": null,
+   "registration_links": {
+    "quickfeis": "https://www.quickfeis.com/"
+   },
+   "source": "quickfeis",
+   "source_id": "friendship-feis-2027-07-25",
+   "source_url": "https://www.quickfeis.com/",
+   "sources": [
+    {
+     "source": "quickfeis",
+     "url": "https://www.quickfeis.com/"
+    }
+   ],
+   "start_date": "2027-07-25",
    "state": null,
    "venue": null,
    "website": null
@@ -2375,8 +2433,8 @@
   },
   {
    "address": null,
-   "city": null,
-   "country": "US",
+   "city": "USA - TBC",
+   "country": null,
    "end_date": "2027-10-02",
    "extra": {},
    "host": "Gray School of Irish Dance",
@@ -2394,14 +2452,14 @@
     }
    ],
    "start_date": "2027-10-02",
-   "state": "CT",
-   "venue": null,
+   "state": null,
+   "venue": "Connecticut",
    "website": "http://www.grayschool.com"
   },
   {
    "address": null,
-   "city": null,
-   "country": "US",
+   "city": "USA - TBC",
+   "country": null,
    "end_date": "2027-10-03",
    "extra": {},
    "host": "Gray School of Irish Dance",
@@ -2419,8 +2477,8 @@
     }
    ],
    "start_date": "2027-10-03",
-   "state": "CT",
-   "venue": null,
+   "state": null,
+   "venue": "Connecticut",
    "website": "https://www.grayschool.com/"
   },
   {
@@ -2578,9 +2636,9 @@
    "website": null
   },
   {
-   "address": null,
-   "city": "Stratford",
-   "country": "US",
+   "address": "CT",
+   "city": "USA - TBC",
+   "country": null,
    "end_date": "2027-11-07",
    "extra": {},
    "host": "Lenihan School",
@@ -2598,8 +2656,8 @@
     }
    ],
    "start_date": "2027-11-07",
-   "state": "CT",
-   "venue": null,
+   "state": null,
+   "venue": "Stratford",
    "website": "https://lenihanirishdance.com/"
   },
   {

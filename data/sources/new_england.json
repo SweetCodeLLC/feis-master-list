@@ -220,9 +220,9 @@
   "website": "https://www.facebook.com/watervillevalleyfeisanna"
  },
  {
-  "address": "25 Village Road",
+  "address": "25 Village Rd",
   "city": "Waterville Valley",
-  "country": null,
+  "country": "US",
   "end_date": "2027-05-02",
   "extra": {},
   "host": "Sullivan School & Woods School",
@@ -241,8 +241,8 @@
  },
  {
   "address": null,
-  "city": null,
-  "country": "US",
+  "city": "USA - TBC",
+  "country": null,
   "end_date": "2027-05-23",
   "extra": {},
   "host": "Mulcahy Irish Dance",
@@ -255,8 +255,8 @@
   "source_url": null,
   "sources": [],
   "start_date": "2027-05-23",
-  "state": "CT",
-  "venue": null,
+  "state": null,
+  "venue": "Connecticut",
   "website": "http://mulcahyacademy.com"
  },
  {
@@ -481,8 +481,8 @@
  },
  {
   "address": null,
-  "city": null,
-  "country": "US",
+  "city": "USA - TBC",
+  "country": null,
   "end_date": "2027-10-02",
   "extra": {},
   "host": "Gray School of Irish Dance",
@@ -495,14 +495,14 @@
   "source_url": null,
   "sources": [],
   "start_date": "2027-10-02",
-  "state": "CT",
-  "venue": null,
+  "state": null,
+  "venue": "Connecticut",
   "website": "http://www.grayschool.com"
  },
  {
   "address": null,
-  "city": null,
-  "country": "US",
+  "city": "USA - TBC",
+  "country": null,
   "end_date": "2027-10-03",
   "extra": {},
   "host": "Gray School of Irish Dance",
@@ -515,8 +515,8 @@
   "source_url": null,
   "sources": [],
   "start_date": "2027-10-03",
-  "state": "CT",
-  "venue": null,
+  "state": null,
+  "venue": "Connecticut",
   "website": "https://www.grayschool.com/"
  },
  {
@@ -580,9 +580,9 @@
   "website": "http://www.heaveyquinn.com"
  },
  {
-  "address": null,
-  "city": "Stratford",
-  "country": "US",
+  "address": "CT",
+  "city": "USA - TBC",
+  "country": null,
   "end_date": "2027-11-07",
   "extra": {},
   "host": "Lenihan School",
@@ -595,8 +595,8 @@
   "source_url": null,
   "sources": [],
   "start_date": "2027-11-07",
-  "state": "CT",
-  "venue": null,
+  "state": null,
+  "venue": "Stratford",
   "website": "https://lenihanirishdance.com/"
  },
  {
